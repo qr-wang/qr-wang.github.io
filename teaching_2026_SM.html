@@ -4,13 +4,13 @@
 <head>
 
 <meta charset="utf-8">
-<!-- 教师开关：课表、人物正文和投影从开学展示至 11 月 30 日。 -->
+<!-- 教师开关：课表、人物正文和投影从开学展示至 12 月 2 日。 -->
 <script id="sm-release-config">
 const SHOW_ALL_CONTENT = true;
 // 固定展示范围；故事日期键沿用原材料 ID，与当前课表日期分别管理。
-const SCHEDULE_THROUGH = "2026-11-30";
-const STORY_THROUGH = "2026-11-30";
-const VISIBLE_STORY_DATES = ["09-16", "09-21", "09-23", "09-28", "09-30", "10-12", "10-14", "11-25", "10-28", "11-16", "11-18", "11-04", "11-23", "11-30", "10-21", "12-02", "12-09", "11-11", "11-29"];
+const SCHEDULE_THROUGH = "2026-12-02";
+const STORY_THROUGH = "2026-12-02";
+const VISIBLE_STORY_DATES = ["09-16", "09-21", "09-23", "09-28", "09-30", "10-12", "10-14", "11-25", "10-28", "11-16", "11-18", "11-04", "11-23", "11-30", "10-21", "12-02", "12-09", "11-11", "11-29", "12-07"];
 const HIDDEN_STORY_DATES = [];
 const EARLY_STORY_DATES = [];
 window.SM_RELEASE_CONFIG = { scheduleThrough: SCHEDULE_THROUGH, storyThrough: STORY_THROUGH, earlyStoryDates: EARLY_STORY_DATES, showAll: SHOW_ALL_CONTENT, visibleStoryDates: VISIBLE_STORY_DATES, hiddenStoryDates: HIDDEN_STORY_DATES, timeZone: 'Asia/Shanghai' };
@@ -1043,6 +1043,10 @@ html.sm-wide-screen {background:#151515;overflow:hidden;}
 .sm-page-wide-image .sm-page-media {width:100%;max-width:1000px;margin:0 auto;}
 #sm-stories .sm-page-wide-image .sm-page-media img {height:auto;max-height:300px;object-fit:contain;}
 #sm-stories .sm-page-wide-image .sm-page-media figcaption {font-size:20px;line-height:1.5;text-align:center;margin-top:20px;}
+
+/* Landau’s story slides use larger text in classroom projection. */
+.sm-wide-screen #sm-story-12-07 .sm-slide-block-title {font-size:25px;}
+.sm-wide-screen #sm-story-12-07 .sm-slide-block .sm-story-beats p {font-size:24px;line-height:1.5;margin:10px 0;}
 
 /* Give projection text enough size for the back of the classroom. */
 .sm-wide-screen #sm-story-11-29 .sm-slide-block-title {font-size:25px;}
@@ -8153,12 +8157,12 @@ Section 6. The Theory of Gravitation
     "kind": "biography",
     "lines": [
       "1908：出生于 Baku。1927 年从 Leningrad 大学毕业，后来在 Copenhagen 同 Bohr 交流。",
-      "1932–1937：在 Kharkiv 工作。1937 年到 Moscow，加入 Kapitza 的物理问题研究所。",
-      "和 Lifshitz 合作写理论物理教程，并组织学派的讨论班。",
+      "1932–1937：在 Kharkiv 工作，后赴 Moscow 主持理论室。与 Lifshitz 合写《理论物理教程》。",
+      "1944–1945：研究燃烧与爆炸波。二战结束后，他又参与苏联原子项目的理论工作。",
       "1962：因凝聚态理论、特别是液氦研究获诺贝尔物理学奖。"
     ],
     "incremental": false,
-    "lead": "用少数几个物理量理解磁场中的电子、相变和超流。",
+    "lead": "从量子理论、凝聚态到等离子体和流体。",
     "images": [
       {
         "src": "teaching/2026F_SM/portraits/lev-landau.jpg",
@@ -8174,6 +8178,14 @@ Section 6. The Theory of Gravitation
       {
         "label": "Landau biography",
         "url": "https://encyclopedia.yivo.org/article.aspx/Landau_Lev_Davidovich"
+      },
+      {
+        "label": "朗道论文完整目录，《Physics–Uspekhi》",
+        "url": "https://ufn.ru/en/articles/1998/6/k/references.html"
+      },
+      {
+        "label": "Kiselev，依据档案研究朗道在苏联原子项目中的工作",
+        "url": "https://ufn.ru/en/articles/2008/9/d/"
       }
     ],
     "emphasizeDates": true
@@ -8198,34 +8210,35 @@ Section 6. The Theory of Gravitation
     ]
   },
   {
-    "title": "2. 怎样用一张自由能图看相变？",
+    "title": "2. 磁体怎样选方向，液氦怎样开始耗散？",
     "layout": "overview",
     "kind": "contributions",
     "incremental": false,
-    "lines": [
-      "零场下，磁化 \\(m\\) 向上或向下等价，自由能只保留偶次项。",
-      "高温时 \\(m=0\\) 最稳定。温度改变使 \\(a(T)\\) 变负后，最低点分成两边，系统就得选择一个方向。",
-      "同样的办法也可以描述液晶和超导，只需换成相应的序参量。"
-    ],
-    "formulas": [
+    "blocks": [
       {
-        "source": "sm-landau-formula-1"
-      }
-    ]
-  },
-  {
-    "title": "3. 液氦流起来，什么能带走能量？",
-    "layout": "overview",
-    "kind": "contributions",
-    "incremental": false,
-    "lines": [
-      "流体可以通过产生声子等激发失去能量。速度太低时，产生激发不符合能量条件。",
-      "\\(\\epsilon(p)\\) 是激发的能量，\\(p\\) 是它的动量大小。比一比不同激发的能量与动量，就得到一个速度阈值。",
-      "Landau 把超流问题和可测量的激发谱联系起来。容器中的涡旋和边界还会影响实际临界速度。"
-    ],
-    "formulas": [
+        "heading": "相变：看自由能的最低点",
+        "formulas": [
+          {
+            "source": "sm-landau-formula-1"
+          }
+        ],
+        "lines": [
+          "零场下，磁化 \\(m\\) 向上或向下等价，自由能只保留偶次项。",
+          "高温时 \\(m=0\\) 最稳定。\\(a(T)\\) 变负后，最低点分到两边，磁体选一个方向。",
+          "换成相应的序参量，这个思路也能描述液晶和超导。"
+        ]
+      },
       {
-        "source": "sm-landau-formula-2"
+        "heading": "超流：看流动能不能产生激发",
+        "formulas": [
+          {
+            "source": "sm-landau-formula-2"
+          }
+        ],
+        "lines": [
+          "\\(\\epsilon(p)\\) 是激发能，\\(p\\) 是动量大小。流过容器时，速度低于这个阈值，流动无法靠产生这类激发来耗散。",
+          "这样可以从可测的激发谱估算临界速度。涡旋和边界会影响实际测得的速度。"
+        ]
       }
     ],
     "sources": [
@@ -8236,7 +8249,7 @@ Section 6. The Theory of Gravitation
     ]
   },
   {
-    "title": "4. 金属里的电子相互推挤，费米面还在吗？",
+    "title": "3. 金属里的电子相互推挤，费米面还在吗？",
     "layout": "overview",
     "kind": "contributions",
     "incremental": false,
@@ -8260,21 +8273,293 @@ Section 6. The Theory of Gravitation
     ]
   },
   {
-    "title": "讨论班怎么来了个消防员？",
-    "layout": "overview",
-    "kind": "notes",
-    "incremental": false,
-    "lines": [
-      "据 Ioffe 回忆，Landau 的讨论班一向准时，Migdal 偶尔能多得五分钟。",
-      "一次开到中途，有人戴着消防头盔进来要求清场。众人正要起身，他摘下头盔，原来是 Migdal。",
-      "Ioffe 还记得另一种训练：向学长打听考过什么题，然后自己推导。Landau 看的是解题过程。"
+    "title": "年轻的朗道嫌自己生晚了几年",
+    "lead": "1925–1927 年，量子力学的基本框架迅速建立，朗道才十七到十九岁。",
+    "blocks": [
+      {
+        "heading": "好问题都让别人做完了吗？",
+        "lines": [
+          "据 Kip Thorne 记述，朗道 1929 年在柏林感叹，自己晚生了几年，没赶上那一代人创立量子力学，有趣的问题似乎都已被做掉。",
+          "次年，他就用量子力学解释了金属的轨道抗磁性。后来，他又用激发谱和准粒子研究液氦和费米液体。"
+        ]
+      },
+      {
+        "heading": "别人写的论文，他先自己算一遍",
+        "lines": [
+          "Peierls 回忆，1929 年在苏黎世，朗道读论文时往往先看问题和作者的思路，然后合上论文自己算。",
+          "独立算出的结果和作者一致，他才认可这篇论文的结果。",
+          "据 Lifshitz 回忆，朗道还在办公室门上挂过一块牌子，提醒来客当心，他会咬人。"
+        ]
+      }
     ],
     "sources": [
       {
-        "label": "Boris Ioffe 的亲历回忆",
+        "label": "Kip Thorne，《Black Holes and Time Warps》",
+        "url": "https://harksen.is/assets/files/kip-thorne.pdf#page=185"
+      },
+      {
+        "label": "朗道 1930 年抗磁性论文",
+        "url": "https://doi.org/10.1007/BF01397213"
+      },
+      {
+        "label": "Lifshitz 回忆，Soviet Physics Uspekhi 12（1969），135–145 页",
+        "url": "https://ufn.ru/ufn69/ufn69_1/ufn691i.pdf"
+      }
+    ],
+    "layout": "overview",
+    "kind": "notes",
+    "incremental": false
+  },
+  {
+    "title": "十卷教材与「理论最低限度」口试",
+    "layout": "overview",
+    "kind": "notes",
+    "incremental": false,
+    "blocks": [
+      {
+        "heading": "十卷《理论物理教程》",
+        "lines": [
+          "朗道在哈尔科夫开始筹划，与 Lifshitz 等人把力学、场论、量子力学、流体等写成一套书。车祸后，合作者继续编修，最终出了十卷。",
+          "本课可对照第 5 卷《统计物理学》上册。第 9 卷是下册，讲费米液体和超流。"
+        ]
+      },
+      {
+        "heading": "「最低限度」要考什么？",
+        "lines": [
+          "考生打电话约考。先当场算积分、解微分方程，再分科考力学、电动力学、量子力学、统计物理等。",
+          "各时期的科目和考官有所调整。到 1961 年底，朗道的笔记本上记了 43 位通过者。"
+        ]
+      },
+      {
+        "heading": "Ioffe 用了另一种解法，朗道再给二十分钟",
+        "wide": true,
+        "lines": [
+          "据 Ioffe 回忆，口试在朗道家里，书和笔记留在门厅，桌上只有白纸。朗道每隔十五到二十分钟回来看看推导。",
+          "一次考统计物理，Ioffe 用了朗道没料到的解法。朗道多给了他二十分钟，看到正确结果后重新检查推导，认可了这条解法。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lifshitz 回忆，Soviet Physics Uspekhi 12（1969），135–145 页",
+        "url": "https://ufn.ru/ufn69/ufn69_1/ufn691i.pdf"
+      },
+      {
+        "label": "Ioffe 本人回忆，Landau’s Theoretical Minimum",
         "url": "https://arxiv.org/abs/hep-ph/0204295"
+      },
+      {
+        "label": "Elsevier，《统计物理学》上册（第 5 卷）",
+        "url": "https://shop.elsevier.com/books/course-of-theoretical-physics/landau/978-0-08-023038-2"
+      },
+      {
+        "label": "教程各卷原序",
+        "url": "https://mathshistory.st-andrews.ac.uk/Extras/Prefaces_Landau_Lifshitz/"
+      },
+      {
+        "label": "郝柏林《朗道百年》，附录收录 43 人名单",
+        "url": "https://www.cpsjournals.cn/article/id/5d7639b217ea363c2411c082"
       }
     ]
+  },
+  {
+    "title": "两位中国物理学家去考「朗道势垒」",
+    "layout": "overview",
+    "kind": "notes",
+    "incremental": false,
+    "blocks": [
+      {
+        "heading": "郝柏林：看谁先说「再见」",
+        "lines": [
+          "1961 年在莫斯科，朗道亲自考郝柏林数学。郝柏林用张量指标做一道矢量题，朗道看了大笑，指给他一条捷径。",
+          "做完五道题，朗道先说了「再见」，把后续考官的名单交给他。按郝柏林听来的说法，老师先道别是个好兆头。",
+          "朗道车祸后，郝柏林在 1962 年由 Abrikosov 主考，通过最后一门量子场论，随后跟随他做研究。"
+        ]
+      },
+      {
+        "heading": "卓益忠：一边上课，一边考完九门",
+        "lines": [
+          "1956 年赴苏。卓益忠回忆，首门数学和末门量子场论由朗道亲自考。他用近两年通过全部九门。",
+          "朗道原打算访问中国，还想请卓益忠做翻译。据卓益忠回忆，朗道后来以考试耗时太长为由，谢绝收他为研究生。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "郝柏林本人回忆，《朗道百年》",
+        "url": "https://www.cpsjournals.cn/article/id/5d7639b217ea363c2411c082"
+      },
+      {
+        "label": "卓益忠口述，刘寄星整理，《怀念卓益忠同志》",
+        "url": "https://wuli.iphy.ac.cn/cn/article/pdf/preview/10.7693/wl20171107.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "title": "把物理学家排在对数刻度上",
+    "lead": "朗道用对数刻度开玩笑。按他的算法，贡献每差一档就差十倍。",
+    "blocks": [
+      {
+        "heading": "牛顿排在最高的 0 档",
+        "lines": [
+          "Akhiezer 回忆，1934 年朗道把 Newton 和 Einstein 都列在 0 档。",
+          "在 Ginzburg 记下的版本里，Einstein 是 0.5 档，Bohr、Schrödinger、Heisenberg、Dirac、Fermi 等在第 1 档。"
+        ]
+      },
+      {
+        "heading": "他凭哪项工作把自己从 2.5 升到 2？",
+        "lines": [
+          "郝柏林转述说，升档是在朗道和 Ginzburg 写完 1950 年的超导理论之后。该理论把超导序参量和电磁场联系起来。",
+          "Ginzburg 记得朗道因满意某项工作而升档，已记不清是哪项。"
+        ]
+      },
+      {
+        "heading": "Feynman 听了，还不同意",
+        "lines": [
+          "1963 年，Ginzburg 告诉 Feynman，朗道觉得费曼的成果比自己的更重要。费曼听了，马上表示不同意。"
+        ],
+        "wide": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ginzburg 对排名和 Feynman 谈话的回忆",
+        "url": "https://physicstoday.aip.org/features/a-tribute-by-vitaly-ginzburg"
+      },
+      {
+        "label": "Akhiezer《老师与朋友》，收于《回忆朗道》，第 50 页",
+        "url": "https://ru.djvu.online/file/X2rQzYCn1JbjP"
+      },
+      {
+        "label": "郝柏林《朗道百年》，1950 年超导理论的说法",
+        "url": "https://www.cpsjournals.cn/article/id/5d7639b217ea363c2411c082"
+      },
+      {
+        "label": "Bessarab《朗道生涯片段》转引 Ginzburg 的原文",
+        "url": "https://imwerden.de/pdf/bessarab_landau_1971__ocr.pdf#page=52"
+      }
+    ],
+    "layout": "overview",
+    "kind": "notes",
+    "incremental": false
+  },
+  {
+    "title": "Kapitza 的求援信与莫斯科的诺奖",
+    "blocks": [
+      {
+        "heading": "1938–1939 年，从入狱到获释",
+        "lines": [
+          "1938 年，朗道因反斯大林传单案被捕。Kapitza 写信给 Molotov，说明液氦实验需要朗道的理论，并另函为他担保。朗道次年获释，1941 年发表液氦超流理论。"
+        ]
+      },
+      {
+        "heading": "1962 年，瑞典大使到莫斯科颁奖",
+        "lines": [
+          "1962 年 1 月 7 日，朗道在去杜布纳途中遭遇严重车祸，此后未能恢复科研。同年，他因凝聚态理论、尤其是液氦研究获诺奖，由瑞典驻苏大使在莫斯科颁奖。1968 年去世。"
+        ]
+      },
+      {
+        "heading": "朗道学派与冷战中的苏美交流",
+        "wide": true,
+        "lines": [
+          "朗道是苏联理论物理的领军人物之一。他的讨论班吸引各地同行，学生轮流讲美国《Physical Review》的新论文。后来 Abrikosov、Khalatnikov 等人创办了朗道理论物理研究所。",
+          "冷战初期，苏美物理学家很少互访。1955 年，美国物理联合会开始英译苏联 JETP，Dyson 也参与翻译。1956 年，Gell-Mann 等美国物理学家赴莫斯科开会。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kapitza 1939 年求援书信及档案",
+        "url": "https://www.ufn.ru/ufn97/ufn97_12/ufn9712c.pdf#page=10"
+      },
+      {
+        "label": "Lifshitz 回忆，Soviet Physics Uspekhi 12（1969），135–145 页",
+        "url": "https://ufn.ru/ufn69/ufn69_1/ufn691i.pdf"
+      },
+      {
+        "label": "Ginzburg 对排名和 Feynman 谈话的回忆",
+        "url": "https://physicstoday.aip.org/features/a-tribute-by-vitaly-ginzburg"
+      },
+      {
+        "label": "Ioffe 回忆朗道讨论班",
+        "url": "https://arxiv.org/abs/hep-ph/0204295"
+      },
+      {
+        "label": "Khalatnikov 回忆研究所的创办",
+        "url": "https://www.itp.ac.ru/files/history/khalat.pdf"
+      },
+      {
+        "label": "Ambegaokar 回忆美国物理联合会的翻译计划",
+        "url": "https://vinay.lassp.cornell.edu/landau-memorial-talk.pdf"
+      },
+      {
+        "label": "Gell-Mann 的 1956 年莫斯科会议见闻",
+        "url": "https://calteches.library.caltech.edu/169/2/ES20.1.1956.pdf#page=29"
+      }
+    ],
+    "layout": "overview",
+    "kind": "notes",
+    "incremental": false
+  },
+  {
+    "title": "同一个发现，怎样在两地各做一遍？",
+    "blocks": [
+      {
+        "heading": "同步加速器的相位稳定性",
+        "lines": [
+          "1944 年，苏联的 Veksler 率先提出相位稳定性。粒子提早或迟到一点，多次加速后仍可保持在同一束团里。",
+          "1945 年，美国的 McMillan 独立提出同一原理。他后来写信告诉 Veksler，当时没看到苏联期刊上的论文。"
+        ]
+      },
+      {
+        "heading": "电子顺磁共振（EPR）",
+        "lines": [
+          "Zavoisky 1944 年在苏联喀山测到电子自旋的共振吸收，1945 年率先发表。",
+          "牛津团队独立开展微波实验。Bagguley 和 Griffiths 在 1947 年发表结果时，已引用 Zavoisky 的工作。"
+        ]
+      },
+      {
+        "heading": "二维拓扑相变（BKT）",
+        "wide": true,
+        "lines": [
+          "1970–1971 年，苏联的 Berezinskii 发表二维相变的先行研究。Kosterlitz 回忆，他和 Thouless 在英国起步时还不知道这项工作。",
+          "二人发展了涡旋解缚理论。低温时涡旋与反涡旋成对，升温后可以分开。他们在 1973 年的论文里已引用 Berezinskii。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "McMillan 致 Veksler 的信（CERN 讲座档案，第 19 页）",
+        "url": "https://indico.cern.ch/event/699253/attachments/1598073/2532403/CERN_ATS_Nagaitsev_Feb6_2018_final.pdf#page=19"
+      },
+      {
+        "label": "McMillan 的同步加速器原论文（1945）",
+        "url": "https://doi.org/10.1103/PhysRev.68.143"
+      },
+      {
+        "label": "Bagguley 与 Griffiths 的牛津实验论文（1947），开头引用 Zavoisky",
+        "url": "https://doi.org/10.1038/160532b0"
+      },
+      {
+        "label": "Bleaney 回忆牛津微波实验的起步",
+        "url": "https://doi.org/10.1080/00107518408210721"
+      },
+      {
+        "label": "Berezinskii 的 1971 年论文（英译本）",
+        "url": "https://jetp.ras.ru/cgi-bin/dn/e_034_03_0610.pdf"
+      },
+      {
+        "label": "Kosterlitz 诺奖演讲，回忆研究起步时尚不知道 Berezinskii 的工作",
+        "url": "https://www.nobelprize.org/uploads/2018/06/kosterlitz-lecture.pdf#page=5"
+      },
+      {
+        "label": "Kosterlitz 与 Thouless 回忆在发表前得知 Berezinskii 的先行工作",
+        "url": "https://garfield.library.upenn.edu/classics1991/A1991GK52600001.pdf#page=1"
+      }
+    ],
+    "layout": "overview",
+    "kind": "notes",
+    "incremental": false
   }
 ], "12-09": [
   {
