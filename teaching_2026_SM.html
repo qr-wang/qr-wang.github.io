@@ -4,13 +4,13 @@
 <head>
 
 <meta charset="utf-8">
-<!-- 教师开关：课表、人物正文和投影从开学展示至 12 月 2 日。 -->
+<!-- 教师开关：课表展示至 12 月 7 日；人物正文和投影展示至 12 月 9 日。 -->
 <script id="sm-release-config">
 const SHOW_ALL_CONTENT = true;
 // 固定展示范围；故事日期键沿用原材料 ID，与当前课表日期分别管理。
-const SCHEDULE_THROUGH = "2026-12-02";
-const STORY_THROUGH = "2026-12-02";
-const VISIBLE_STORY_DATES = ["09-16", "09-21", "09-23", "09-28", "09-30", "10-12", "10-14", "11-25", "10-28", "11-16", "11-18", "11-04", "11-23", "11-30", "10-21", "12-02", "12-09", "11-11", "11-29", "12-07"];
+const SCHEDULE_THROUGH = "2026-12-07";
+const STORY_THROUGH = "2026-12-09";
+const VISIBLE_STORY_DATES = ["09-16", "09-21", "09-23", "09-28", "09-30", "10-12", "10-14", "11-25", "10-28", "11-16", "11-18", "11-04", "11-23", "11-30", "10-21", "12-02", "12-09", "11-11", "11-29", "12-07", "12-16", "10-19"];
 const HIDDEN_STORY_DATES = [];
 const EARLY_STORY_DATES = [];
 window.SM_RELEASE_CONFIG = { scheduleThrough: SCHEDULE_THROUGH, storyThrough: STORY_THROUGH, earlyStoryDates: EARLY_STORY_DATES, showAll: SHOW_ALL_CONTENT, visibleStoryDates: VISIBLE_STORY_DATES, hiddenStoryDates: HIDDEN_STORY_DATES, timeZone: 'Asia/Shanghai' };
@@ -1377,7 +1377,7 @@ section.sm-attendance.sm-attendance-compact img {left:-34.375%;top:-48.4375%;wid
 #sm-low-temperature-heat-capacity, :is(#sm-anderson-classroom-supplement, #sm-pauli-classroom-supplement) > h3 {color:#000;}
 #sm-low-temperature-heat-capacity .sm-reading-gallery, #sm-fermi-bose-occupations .sm-reading-gallery {max-width:920px;}
 #sm-fermi-integrals .sm-gallery-pair {max-width:1120px;}
-.sm-project :is(#sm-anderson-classroom-supplement, #sm-anderson-supplement-link, #sm-pauli-classroom-supplement, #sm-pauli-supplement-link) {display:none;}
+.sm-project :is(#sm-anderson-classroom-supplement, #sm-anderson-supplement-link, #sm-pauli-classroom-supplement, #sm-pauli-supplement-link, #sm-carnot-supplement-link) {display:none;}
 #sm-debye-heat-capacity-supplement .sm-reading-gallery img {max-height:none;object-fit:contain;}
 </style>
 </head>
@@ -1942,36 +1942,36 @@ Section 6. The Theory of Gravitation
 <span id="sm-story-index" hidden></span>
 <table id="sm-course-schedule"><colgroup><col style="width:24%"><col style="width:52%"><col style="width:24%"></colgroup><thead><tr><th scope="col">周次与日期</th><th scope="col">上课内容</th><th scope="col">人物与材料</th></tr></thead><tbody>
 <tr data-sm-release="2026-09-14"><td>第 1 周周一，9 月 14 日</td><td><a href="teaching/2026F_SM/intro.pdf" target="_blank" rel="noopener noreferrer">统计力学导论</a></td><td></td></tr>
-<tr data-sm-release="2026-09-16"><td>第 1 周周三，9 月 16 日</td><td>微观态与统计平均；微正则系综与等概率假设；Boltzmann 熵、热力学第二定律与能量交换时的熵最大条件</td><td>Ludwig Eduard Boltzmann<br><a href="#week1-2-Boltzmann">课后阅读</a> / <a href="#week1-2-Boltzmann-story" data-sm-project>全屏投影</a></td></tr>
-<tr data-sm-release="2026-09-21"><td>第 2 周周一，9 月 21 日</td><td>从熵定义温度与热平衡条件；热容、熵变与热力学稳定性；二能级系统、Stirling 近似与负温度</td><td>Rudolf Julius Emanuel Clausius<br><a href="#week2-1-Clausius">课后阅读</a> / <a href="#week2-1-Clausius-story" data-sm-project>全屏投影</a></td></tr>
-<tr data-sm-release="2026-09-23"><td>第 2 周周三，9 月 23 日</td><td>压强、体积与热力学第一定律；正则系综、Boltzmann 分布与配分函数；能量涨落、系综等价与二能级系统</td><td>Josiah Willard Gibbs<br><a href="#week2-2-Gibbs">课后阅读</a> / <a href="#week2-2-Gibbs-story" data-sm-project>全屏投影</a></td></tr>
-<tr data-sm-release="2026-09-28"><td>第 3 周周一，9 月 28 日</td><td>Gibbs 熵及 Shannon、von Neumann、Rényi 熵；自由能与 Legendre 变换；系综等价与最大熵原理</td><td>John Joseph Hopfield<br>Geoffrey Everest Hinton<br><a href="#week3-1-Hopfield-Hinton">课后阅读</a> / <a href="#week3-1-Hopfield-Hinton-story" data-sm-project>全屏投影</a></td></tr>
-<tr data-sm-release="2026-09-30"><td>第 3 周周三，9 月 30 日</td><td>化学势与粒子交换平衡；巨正则分布、巨配分函数与粒子数涨落；巨热力学势 \(\Phi=-pV\) 与 Euler 关系</td><td>Ryogo Kubo<br><a href="#week3-2-Kubo">课后阅读</a> / <a href="#week3-2-Kubo-story" data-sm-project>全屏投影</a></td></tr>
+<tr data-sm-release="2026-09-16"><td>第 1 周周三，9 月 16 日</td><td>微观态与统计平均；微正则系综与等概率假设；Boltzmann 熵与熵最大原理</td><td>Ludwig Eduard Boltzmann<br><a href="#week1-2-Boltzmann">课后阅读</a> / <a href="#week1-2-Boltzmann-story" data-sm-project>全屏投影</a></td></tr>
+<tr data-sm-release="2026-09-21"><td>第 2 周周一，9 月 21 日</td><td>温度与热平衡；热容和热力学稳定性；二能级系统的负温度</td><td>Rudolf Julius Emanuel Clausius<br><a href="#week2-1-Clausius">课后阅读</a> / <a href="#week2-1-Clausius-story" data-sm-project>全屏投影</a></td></tr>
+<tr data-sm-release="2026-09-23"><td>第 2 周周三，9 月 23 日</td><td>压强与热力学第一定律；正则系综、配分函数与能量涨落</td><td>Josiah Willard Gibbs<br><a href="#week2-2-Gibbs">课后阅读</a> / <a href="#week2-2-Gibbs-story" data-sm-project>全屏投影</a></td></tr>
+<tr data-sm-release="2026-09-28"><td>第 3 周周一，9 月 28 日</td><td>Gibbs 熵与最大熵原理；Helmholtz 自由能与 Legendre 变换；系综等价</td><td>John Joseph Hopfield<br>Geoffrey Everest Hinton<br><a href="#week3-1-Hopfield-Hinton">课后阅读</a> / <a href="#week3-1-Hopfield-Hinton-story" data-sm-project>全屏投影</a></td></tr>
+<tr data-sm-release="2026-09-30"><td>第 3 周周三，9 月 30 日</td><td>化学势与粒子交换；巨正则系综与粒子数涨落；巨热力学势与 Euler 关系</td><td>Ryogo Kubo<br><a href="#week3-2-Kubo">课后阅读</a> / <a href="#week3-2-Kubo-story" data-sm-project>全屏投影</a></td></tr>
 <tr data-sm-release="2026-10-05"><td>第 4 周周一，10 月 5 日</td><td>国庆假期，停课</td><td></td></tr>
 <tr data-sm-release="2026-10-07"><td>第 4 周周三，10 月 7 日</td><td>国庆假期，停课</td><td></td></tr>
-<tr data-sm-release="2026-10-12"><td>第 5 周周一，10 月 12 日</td><td>经典相空间计数与配分函数；热德布罗意波长与理想气体状态方程；能量均分定理</td><td>Elliott Hershel Lieb<br><a href="#week5-1-Lieb">课后阅读</a> / <a href="#week5-1-Lieb-story" data-sm-project>全屏投影</a></td></tr>
-<tr data-sm-release="2026-10-14"><td>第 5 周周三，10 月 14 日</td><td>理想气体熵、不可分辨性与 Gibbs 佯谬；混合熵；巨正则理想气体、化学势与粒子数涨落；Maxwell–Boltzmann 速率分布</td><td>James Clerk Maxwell<br><a href="#week5-2-Maxwell">课后阅读</a> / <a href="#week5-2-Maxwell-story" data-sm-project>全屏投影</a></td></tr>
-<tr data-sm-release="2026-10-19"><td>第 6 周周一，10 月 19 日</td><td><div class="sm-course-current">Maxwell 对速率分布的推导；从分子碰壁得到气体压强；双原子气体的经典平动、转动、振动与热容；自由度冻结问题</div></td><td><div class="sm-person-current">Paul Ehrenfest<br>Tatyana Afanasyeva-Ehrenfest<br><a href="#week6-1-Ehrenfest-Afanasyeva-Ehrenfest">课后阅读</a> / <a href="#week6-1-Ehrenfest-Afanasyeva-Ehrenfest-story" data-sm-project>全屏投影</a></div></td></tr>
-<tr data-sm-release="2026-10-21"><td>第 6 周周三，10 月 21 日</td><td><div class="sm-course-current">Lennard–Jones 势与硬核模型；Mayer \(f\) 函数、低密度展开与第二维里系数；van der Waals 状态方程</div></td><td><div class="sm-person-current">Johannes Diderik van der Waals<br><a href="#week7-2-van-der-Waals">课后阅读</a> / <a href="#week7-2-van-der-Waals-story" data-sm-project>全屏投影</a></div></td></tr>
-<tr data-sm-release="2026-10-26"><td>第 7 周周一，10 月 26 日</td><td><div class="sm-course-current">Debye–Hückel 屏蔽与 Debye 长度；量子态计数、求和变积分；三维非相对论与相对论粒子的态密度</div><div class="sm-course-previous">调整前：簇展开、逸度与巨正则处理；由簇积分得到维里系数</div><div class="sm-course-previous">原计划：相互作用气体导论；Mayer 函数与维里展开</div></td><td><div class="sm-person-current">Paul Adrien Maurice Dirac<br><a href="#week10-1-Dirac">课后阅读</a> / <a href="#week10-1-Dirac-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：杨振宁、李政道</div></td></tr>
-<tr data-sm-release="2026-10-28"><td>第 7 周周三，10 月 28 日</td><td><div class="sm-course-current">一、二、三维态密度；光子气的配分函数与 Planck 分布；Wien 位移律、Stefan–Boltzmann 定律、辐射压与紫外灾难；太阳光谱与宇宙微波背景</div><div class="sm-course-previous">调整前：Debye 屏蔽；量子气体、态密度与求和变积分；非相对论与相对论粒子的态密度</div><div class="sm-course-previous">原计划：van der Waals 修正与真实气体状态方程</div></td><td><div class="sm-person-current">Max Karl Ernst Ludwig Planck<br><a href="#week10-2-Planck">课后阅读</a> / <a href="#week10-2-Planck-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Paul Adrien Maurice Dirac</div></td></tr>
-<tr data-sm-release="2026-11-02"><td>第 8 周周一，11 月 2 日</td><td><div class="sm-course-current">固体热容的 Einstein 与 Debye 模型；声子色散、态密度与 Debye 温度；高温 \(3Nk_B\) 极限与低温 \(T^3\) 定律</div><div class="sm-course-previous">调整前：光子气与 Planck 分布；黑体辐射与 Stefan–Boltzmann 定律</div><div class="sm-course-previous">原计划：簇展开、逸度与巨正则处理</div></td><td><div class="sm-person-current">Peter Joseph William Debye<br><a href="#week8-2-Debye">课后阅读</a> / <a href="#week8-2-Debye-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Max Karl Ernst Ludwig Planck</div></td></tr>
-<tr data-sm-release="2026-11-04"><td>第 8 周周三，11 月 4 日</td><td><div class="sm-course-current">双原子分子的量子转动与振动能级；量子转子和谐振子的配分函数；自由度冻结与定容热容平台</div><div class="sm-course-previous">调整前：Debye 模型、声子与固体低温热容</div><div class="sm-course-previous">原计划：Debye 屏蔽</div></td><td><div class="sm-person-current">Albert Einstein<br><a href="#week9-2-Einstein">课后阅读</a> / <a href="#week9-2-Einstein-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Peter Joseph William Debye</div></td></tr>
+<tr data-sm-release="2026-10-12"><td>第 5 周周一，10 月 12 日</td><td>经典配分函数与相空间计数；理想气体状态方程；能量均分定理</td><td>Elliott Hershel Lieb<br><a href="#week5-1-Lieb">课后阅读</a> / <a href="#week5-1-Lieb-story" data-sm-project>全屏投影</a></td></tr>
+<tr data-sm-release="2026-10-14"><td>第 5 周周三，10 月 14 日</td><td>理想气体熵、混合熵与 Gibbs 佯谬；巨正则理想气体；Maxwell–Boltzmann 速率分布</td><td>James Clerk Maxwell<br><a href="#week5-2-Maxwell">课后阅读</a> / <a href="#week5-2-Maxwell-story" data-sm-project>全屏投影</a></td></tr>
+<tr data-sm-release="2026-10-19"><td>第 6 周周一，10 月 19 日</td><td><div class="sm-course-current">Maxwell 速率分布的推导；分子碰壁与气体压强；双原子气体的经典热容</div></td><td><div class="sm-person-current">Paul Ehrenfest<br>Tatyana Afanasyeva-Ehrenfest<br><a href="#week6-1-Ehrenfest-Afanasyeva-Ehrenfest">课后阅读</a> / <a href="#week6-1-Ehrenfest-Afanasyeva-Ehrenfest-story" data-sm-project>全屏投影</a></div></td></tr>
+<tr data-sm-release="2026-10-21"><td>第 6 周周三，10 月 21 日</td><td><div class="sm-course-current">Lennard–Jones 势与 Mayer 函数；第二维里系数与 van der Waals 状态方程</div></td><td><div class="sm-person-current">Johannes Diderik van der Waals<br><a href="#week7-2-van-der-Waals">课后阅读</a> / <a href="#week7-2-van-der-Waals-story" data-sm-project>全屏投影</a></div></td></tr>
+<tr data-sm-release="2026-10-26"><td>第 7 周周一，10 月 26 日</td><td><div class="sm-course-current">Debye 屏蔽与屏蔽长度；量子态计数；三维非相对论与相对论粒子的态密度</div><div class="sm-course-previous">调整前：簇展开、逸度与巨正则处理；由簇积分得到维里系数</div><div class="sm-course-previous">原计划：相互作用气体导论；Mayer 函数与维里展开</div></td><td><div class="sm-person-current">Paul Adrien Maurice Dirac<br><a href="#week10-1-Dirac">课后阅读</a> / <a href="#week10-1-Dirac-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：杨振宁、李政道</div></td></tr>
+<tr data-sm-release="2026-10-28"><td>第 7 周周三，10 月 28 日</td><td><div class="sm-course-current">不同维数的态密度；光子气与 Planck 黑体谱；Wien 位移律、Stefan–Boltzmann 定律与紫外灾难</div><div class="sm-course-previous">调整前：Debye 屏蔽；量子气体、态密度与求和变积分；非相对论与相对论粒子的态密度</div><div class="sm-course-previous">原计划：van der Waals 修正与真实气体状态方程</div></td><td><div class="sm-person-current">Max Karl Ernst Ludwig Planck<br><a href="#week10-2-Planck">课后阅读</a> / <a href="#week10-2-Planck-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Paul Adrien Maurice Dirac</div></td></tr>
+<tr data-sm-release="2026-11-02"><td>第 8 周周一，11 月 2 日</td><td><div class="sm-course-current">固体热容的 Einstein 与 Debye 模型；声子与 Debye 截止频率；高温经典极限与低温 \(T^3\) 定律</div><div class="sm-course-previous">调整前：光子气与 Planck 分布；黑体辐射与 Stefan–Boltzmann 定律</div><div class="sm-course-previous">原计划：簇展开、逸度与巨正则处理</div></td><td><div class="sm-person-current">Peter Joseph William Debye<br><a href="#week8-2-Debye">课后阅读</a> / <a href="#week8-2-Debye-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Max Karl Ernst Ludwig Planck</div></td></tr>
+<tr data-sm-release="2026-11-04"><td>第 8 周周三，11 月 4 日</td><td><div class="sm-course-current">双原子气体的量子转动与振动；自由度冻结与定容热容平台</div><div class="sm-course-previous">调整前：Debye 模型、声子与固体低温热容</div><div class="sm-course-previous">原计划：Debye 屏蔽</div></td><td><div class="sm-person-current">Albert Einstein<br><a href="#week9-2-Einstein">课后阅读</a> / <a href="#week9-2-Einstein-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Peter Joseph William Debye</div></td></tr>
 <tr data-sm-release="2026-11-09"><td>第 9 周周一，11 月 9 日</td><td>期中考试</td><td></td></tr>
-<tr data-sm-release="2026-11-11"><td>第 9 周周三，11 月 11 日</td><td><div class="sm-course-current">全同粒子的交换对称性与自旋–统计关系；逸度、巨配分函数与 Bose–Einstein 分布；理想 Bose 气体的粒子数、内能与压强关系 \(pV=\frac23\langle E\rangle\)</div><div class="sm-course-previous">调整前：转动与振动自由度、冻结效应与双原子分子热容</div><div class="sm-course-previous">原计划：量子气体、态密度与求和变积分</div></td><td><div class="sm-person-current">Satyendra Nath Bose<br><a href="#week12-1-Bose">课后阅读</a> / <a href="#week12-1-Bose-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Albert Einstein</div></td></tr>
-<tr data-sm-release="2026-11-16"><td>第 10 周周一，11 月 16 日</td><td><div class="sm-course-current">Gamma 函数、玻色积分 \(g_s(z)\) 与 Riemann \(\zeta\) 函数；理想玻色气体的高温展开与压强修正；Bose–Einstein 凝聚的临界温度与凝聚比例</div><div class="sm-course-previous">调整前：理想 Bose 气体与 Bose–Einstein 分布；高温经典极限</div><div class="sm-course-previous">原计划：非相对论与相对论粒子的态密度</div></td><td><div class="sm-person-current">Nikolay Nikolayevich Bogoliubov<br><a href="#week10-2-Bogoliubov">课后阅读</a> / <a href="#week10-2-Bogoliubov-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Satyendra Nath Bose</div></td></tr>
-<tr data-sm-release="2026-11-18"><td>第 10 周周三，11 月 18 日</td><td><div class="sm-course-current">理想玻色气体的低温压强与 \(T_c\) 两侧的热容；理想气体凝聚的 Ehrenfest 分类与液氦的 \(\lambda\) 转变；从 Pauli 不相容原理推导 Fermi–Dirac 分布</div><div class="sm-course-previous">调整前：Bose–Einstein 凝聚；临界温度、凝聚比例与热容；凝聚内容结束后介绍 Bogoliubov 的超流与准粒子工作</div><div class="sm-course-previous">原计划：光子气、黑体辐射与 Stefan–Boltzmann 定律</div></td><td><div class="sm-person-current">Enrico Fermi<br><a href="#week12-2-Fermi">课后阅读</a> / <a href="#week12-2-Fermi-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Nikolay Nikolayevich Bogoliubov</div></td></tr>
-<tr data-sm-release="2026-11-23"><td>第 11 周周一，11 月 23 日</td><td><div class="sm-course-current">理想费米气体的态密度与费米积分 \(f_s(z)\)；费米气体的高温经典极限与压强修正；零温费米海、费米面、费米能、基态能量与简并压</div><div class="sm-course-previous">调整前：Fermi–Dirac 分布与理想 Fermi 气体；零温极限与费米能</div><div class="sm-course-previous">原计划：Debye 模型、声子与固体低温热容</div></td><td><div class="sm-person-current">Philip Warren Anderson<br><a href="#week13-2-Anderson">课后阅读</a> / <a href="#week13-2-Anderson-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Enrico Fermi</div></td></tr>
-<tr data-sm-release="2026-11-25"><td>第 11 周周三，11 月 25 日</td><td><div class="sm-course-current">费米面附近的电子–空穴激发与低温热容；由费米分布估算 \(C_V\propto T\)，用 Sommerfeld 展开求线性系数；金属热容的电子项、声子项与铜、银实验</div><div class="sm-course-previous">调整前：低温 Fermi 气体、热容与简并压</div><div class="sm-course-previous">原计划：转动与振动自由度、冻结效应、双原子分子热容</div></td><td><div class="sm-person-current">Wolfgang Ernst Friedrich Pauli<br><a href="#week9-2-Pauli">课后阅读</a> / <a href="#week9-2-Pauli-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Philip Warren Anderson</div></td></tr>
-<tr data-sm-release="2026-11-30"><td>第 12 周周一，11 月 30 日</td><td><div class="sm-course-current">Thomas–Fermi 屏蔽；白矮星的质量–半径关系与 Chandrasekhar 极限</div><div class="sm-course-previous">调整前：白矮星、Chandrasekhar 极限与 Pauli 顺磁性</div><div class="sm-course-previous">原计划：理想 Bose 气体、Bose–Einstein 分布与凝聚</div></td><td><div class="sm-person-current">Subrahmanyan Chandrasekhar<br><a href="#week12-1-Chandrasekhar">课后阅读</a> / <a href="#week12-1-Chandrasekhar-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Wolfgang Ernst Friedrich Pauli</div></td></tr>
-<tr data-sm-release="2026-12-02"><td>第 12 周周三，12 月 2 日</td><td><div class="sm-course-current">Zeeman 分裂与 Pauli 顺磁性；Landau 能级与轨道抗磁性；电子自旋与轨道磁响应的对照</div><div class="sm-course-previous">调整前：Landau 能级、轨道抗磁性与磁场中的电子</div><div class="sm-course-previous">原计划：Fermi–Dirac 分布与理想 Fermi 气体</div></td><td><div class="sm-person-current">Lev Davidovich Landau<br><a href="#week13-1-Landau">课后阅读</a> / <a href="#week13-1-Landau-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Lev Davidovich Landau</div></td></tr>
-<tr data-sm-release="2026-12-07"><td>第 13 周周一，12 月 7 日</td><td><div class="sm-course-current">经典热力学的基本定律与可逆过程；Carnot 循环与热力学温标；热力学势、Maxwell 关系与 Gibbs 自由能的平衡判据</div><div class="sm-course-previous">调整前：Carnot 循环、第二定律与热力学势</div><div class="sm-course-previous">原计划：低温 Fermi 气体、费米能、热容与简并压</div></td><td><div class="sm-person-current">Nicolas Léonard Sadi Carnot<br><a href="#week14-2-Carnot">课后阅读</a> / <a href="#week14-2-Carnot-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Nicolas Léonard Sadi Carnot</div></td></tr>
-<tr data-sm-release="2026-12-09"><td>第 13 周周三，12 月 9 日</td><td><div class="sm-course-current">一维 Ising 模型的转移矩阵严格解；自旋关联与畴壁图像；自由能的解析性与有限温度下无相变</div><div class="sm-course-previous">调整前：液–气相平衡、Clapeyron 关系与热力学应用</div><div class="sm-course-previous">原计划：白矮星、Chandrasekhar 极限与 Pauli 顺磁性</div></td><td><div class="sm-person-current">Rodney James Baxter<br><a href="#week6-1-Baxter">课后阅读</a> / <a href="#week6-1-Baxter-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Michael Ellis Fisher</div></td></tr>
-<tr data-sm-release="2026-12-14"><td>第 14 周周一，12 月 14 日</td><td><div class="sm-course-current">高维 Ising 模型的平均场极限、高配位数下的耦合缩放与 Curie-Weiss 自洽方程；Landau 相变理论、序参量与自由能展开；自发磁化、平均场临界指数及一级与连续相变的自由能图像</div><div class="sm-course-previous">调整前：相变与临界现象；Ising 模型与平均场理论</div><div class="sm-course-previous">原计划：Landau 能级、轨道抗磁性与磁场中的电子</div></td><td><div class="sm-person-current">Pierre Weiss<br><a href="#week14-1-Weiss">课后阅读</a> / <a href="#week14-1-Weiss-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Giorgio Parisi</div></td></tr>
-<tr data-sm-release="2026-12-16"><td>第 14 周周三，12 月 16 日</td><td><div class="sm-course-current">二维 Ising 模型的低温展开与畴壁的能量和熵；Peierls 论证与低温自发磁化；高温展开与偶度子图</div><div class="sm-course-previous">调整前：Landau 理论、序参量、临界指数与普适性</div><div class="sm-course-previous">原计划：Carnot 循环、第二定律与热力学势</div></td><td><div class="sm-person-current">Rudolf Peierls<br><a href="#week14-2-Peierls">课后阅读</a> / <a href="#week14-2-Peierls-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Leo Philip Kadanoff</div></td></tr>
-<tr data-sm-release="2026-12-21"><td>第 15 周周一，12 月 21 日</td><td><div class="sm-course-current">高低温展开在对偶晶格上的对应、Kramers-Wannier 对偶与正方晶格的临界温度；二维 Ising 模型的零场严格解（Kac–Ward / Vdovichenko 方法、自由能积分与临界比热）</div><div class="sm-course-previous">调整前：补充：一维近邻 Ising 模型的转移矩阵解与有限温度下无相变</div><div class="sm-course-previous">原计划：相平衡、Clapeyron 关系与热力学应用</div></td><td><div class="sm-person-current">Lars Onsager<br><a href="#week14-1-Onsager">课后阅读</a> / <a href="#week14-1-Onsager-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Rodney James Baxter</div></td></tr>
+<tr data-sm-release="2026-11-11"><td>第 9 周周三，11 月 11 日</td><td><div class="sm-course-current">交换对称性与自旋–统计关系；Bose–Einstein 分布；理想玻色气体的内能与压强</div><div class="sm-course-previous">调整前：转动与振动自由度、冻结效应与双原子分子热容</div><div class="sm-course-previous">原计划：量子气体、态密度与求和变积分</div></td><td><div class="sm-person-current">Satyendra Nath Bose<br><a href="#week12-1-Bose">课后阅读</a> / <a href="#week12-1-Bose-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Albert Einstein</div></td></tr>
+<tr data-sm-release="2026-11-16"><td>第 10 周周一，11 月 16 日</td><td><div class="sm-course-current">理想玻色气体的高温压强修正；Bose–Einstein 凝聚的临界温度与凝聚比例</div><div class="sm-course-previous">调整前：理想 Bose 气体与 Bose–Einstein 分布；高温经典极限</div><div class="sm-course-previous">原计划：非相对论与相对论粒子的态密度</div></td><td><div class="sm-person-current">Nikolay Nikolayevich Bogoliubov<br><a href="#week10-2-Bogoliubov">课后阅读</a> / <a href="#week10-2-Bogoliubov-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Satyendra Nath Bose</div></td></tr>
+<tr data-sm-release="2026-11-18"><td>第 10 周周三，11 月 18 日</td><td><div class="sm-course-current">凝聚临界温度两侧的热容与液氦 \(\lambda\) 转变；Pauli 不相容原理与 Fermi–Dirac 分布</div><div class="sm-course-previous">调整前：Bose–Einstein 凝聚；临界温度、凝聚比例与热容；凝聚内容结束后介绍 Bogoliubov 的超流与准粒子工作</div><div class="sm-course-previous">原计划：光子气、黑体辐射与 Stefan–Boltzmann 定律</div></td><td><div class="sm-person-current">Enrico Fermi<br><a href="#week12-2-Fermi">课后阅读</a> / <a href="#week12-2-Fermi-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Nikolay Nikolayevich Bogoliubov</div></td></tr>
+<tr data-sm-release="2026-11-23"><td>第 11 周周一，11 月 23 日</td><td><div class="sm-course-current">理想费米气体的高温压强修正；零温费米面、费米能与简并压</div><div class="sm-course-previous">调整前：Fermi–Dirac 分布与理想 Fermi 气体；零温极限与费米能</div><div class="sm-course-previous">原计划：Debye 模型、声子与固体低温热容</div></td><td><div class="sm-person-current">Philip Warren Anderson<br><a href="#week13-2-Anderson">课后阅读</a> / <a href="#week13-2-Anderson-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Enrico Fermi</div></td></tr>
+<tr data-sm-release="2026-11-25"><td>第 11 周周三，11 月 25 日</td><td><div class="sm-course-current">费米面附近的电子–空穴激发；Sommerfeld 展开；金属低温热容的 \(T\) 项与 \(T^3\) 项</div><div class="sm-course-previous">调整前：低温 Fermi 气体、热容与简并压</div><div class="sm-course-previous">原计划：转动与振动自由度、冻结效应、双原子分子热容</div></td><td><div class="sm-person-current">Wolfgang Ernst Friedrich Pauli<br><a href="#week9-2-Pauli">课后阅读</a> / <a href="#week9-2-Pauli-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Philip Warren Anderson</div></td></tr>
+<tr data-sm-release="2026-11-30"><td>第 12 周周一，11 月 30 日</td><td><div class="sm-course-current">Thomas–Fermi 屏蔽；非相对论白矮星的质量–半径关系</div><div class="sm-course-previous">调整前：白矮星、Chandrasekhar 极限与 Pauli 顺磁性</div><div class="sm-course-previous">原计划：理想 Bose 气体、Bose–Einstein 分布与凝聚</div></td><td><div class="sm-person-current">Subrahmanyan Chandrasekhar<br><a href="#week12-1-Chandrasekhar">课后阅读</a> / <a href="#week12-1-Chandrasekhar-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Wolfgang Ernst Friedrich Pauli</div></td></tr>
+<tr data-sm-release="2026-12-02"><td>第 12 周周三，12 月 2 日</td><td><div class="sm-course-current">相对论性电子简并与 Chandrasekhar 极限；磁化强度、磁化率与 Pauli 顺磁性入门</div><div class="sm-course-previous">调整前：Landau 能级、轨道抗磁性与磁场中的电子</div><div class="sm-course-previous">原计划：Fermi–Dirac 分布与理想 Fermi 气体</div></td><td><div class="sm-person-current">Lev Davidovich Landau<br><a href="#week13-1-Landau">课后阅读</a> / <a href="#week13-1-Landau-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Lev Davidovich Landau</div></td></tr>
+<tr data-sm-release="2026-12-07"><td>第 13 周周一，12 月 7 日</td><td><div class="sm-course-current">Zeeman 分裂与 Pauli 顺磁性（高温居里定律、低温费米面响应）；Landau 能级与轨道抗磁性；自旋与轨道磁响应的对照</div><div class="sm-course-previous">调整前：Carnot 循环、第二定律与热力学势</div><div class="sm-course-previous">原计划：低温 Fermi 气体、费米能、热容与简并压</div></td><td><div class="sm-person-current">Nicolas Léonard Sadi Carnot<br><a href="#week14-2-Carnot">课后阅读</a> / <a href="#week14-2-Carnot-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Nicolas Léonard Sadi Carnot</div></td></tr>
+<tr data-sm-release="2026-12-09"><td>第 13 周周三，12 月 9 日</td><td><div class="sm-course-current">一维 Ising 模型的转移矩阵解、自旋关联、畴壁与有限温度下无相变</div><div class="sm-course-previous">调整前：液–气相平衡、Clapeyron 关系与热力学应用</div><div class="sm-course-previous">原计划：白矮星、Chandrasekhar 极限与 Pauli 顺磁性</div></td><td><div class="sm-person-current">Rodney James Baxter<br><a href="#week6-1-Baxter">课后阅读</a> / <a href="#week6-1-Baxter-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Michael Ellis Fisher</div></td></tr>
+<tr data-sm-release="2026-12-14"><td>第 14 周周一，12 月 14 日</td><td><div class="sm-course-current">高配位数极限下的平均场与 Curie–Weiss 方程；Landau 自由能、相变类型与临界指数</div><div class="sm-course-previous">调整前：相变与临界现象；Ising 模型与平均场理论</div><div class="sm-course-previous">原计划：Landau 能级、轨道抗磁性与磁场中的电子</div></td><td><div class="sm-person-current">Pierre Weiss<br><a href="#week14-1-Weiss">课后阅读</a> / <a href="#week14-1-Weiss-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Giorgio Parisi</div></td></tr>
+<tr data-sm-release="2026-12-16"><td>第 14 周周三，12 月 16 日</td><td><div class="sm-course-current">二维 Ising 模型的低温与高温展开；Peierls 论证与自发磁化</div><div class="sm-course-previous">调整前：Landau 理论、序参量、临界指数与普适性</div><div class="sm-course-previous">原计划：Carnot 循环、第二定律与热力学势</div></td><td><div class="sm-person-current">Rudolf Peierls<br><a href="#week14-2-Peierls">课后阅读</a> / <a href="#week14-2-Peierls-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Leo Philip Kadanoff</div></td></tr>
+<tr data-sm-release="2026-12-21"><td>第 15 周周一，12 月 21 日</td><td><div class="sm-course-current">二维 Ising 模型的 Kramers–Wannier 对偶与临界温度；零场严格解与临界比热</div><div class="sm-course-previous">调整前：补充：一维近邻 Ising 模型的转移矩阵解与有限温度下无相变</div><div class="sm-course-previous">原计划：相平衡、Clapeyron 关系与热力学应用</div></td><td><div class="sm-person-current">Lars Onsager<br><a href="#week14-1-Onsager">课后阅读</a> / <a href="#week14-1-Onsager-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Rodney James Baxter</div></td></tr>
 <tr data-sm-release="2026-12-23"><td>第 15 周周三，12 月 23 日</td><td><div class="sm-course-current">课程复习，重点回顾后半学期内容</div><div class="sm-course-previous">调整前：补充：二维 Ising 模型；Peierls 论证、Kramers-Wannier 对偶与临界温度</div><div class="sm-course-previous">原计划：相变、临界现象；Ising 模型与平均场理论</div></td><td></td></tr>
-<tr data-sm-release="2026-12-28"><td>第 16 周周一，12 月 28 日</td><td><div class="sm-course-current">数学拓展（不列入期末考试范围）：李-杨圆定理、配分函数零点与热力学极限中的自由能非解析性；二维 Ising 临界自旋关联的共形协变；四维 Ising 临界磁化涨落的高斯标度极限</div><div class="sm-course-previous">原计划：Landau 理论、序参量、临界指数与普适性</div></td><td><div class="sm-person-current">杨振宁、李政道<br><a href="#week8-1-Yang-Lee">课后阅读</a> / <a href="#week8-1-Yang-Lee-story" data-sm-project>全屏投影</a></div></td></tr>
+<tr data-sm-release="2026-12-28"><td>第 16 周周一，12 月 28 日</td><td><div class="sm-course-current">数学拓展（不列入期末考试范围）：李–杨圆定理；二维 Ising 临界关联的共形协变；四维 Ising 临界涨落的高斯极限</div><div class="sm-course-previous">原计划：Landau 理论、序参量、临界指数与普适性</div></td><td><div class="sm-person-current">杨振宁、李政道<br><a href="#week8-1-Yang-Lee">课后阅读</a> / <a href="#week8-1-Yang-Lee-story" data-sm-project>全屏投影</a></div></td></tr>
 <tr data-sm-release="2026-12-30"><td>第 16 周周三，12 月 30 日</td><td><div class="sm-course-current">期末考试</div><div class="sm-course-previous">原计划：拓展专题</div></td><td></td></tr>
 </tbody></table>
 <details id="sm-story-09-16" class="sm-story" data-sm-release="2026-09-16" hidden>
@@ -4935,6 +4935,7 @@ Section 6. The Theory of Gravitation
 <summary>21 · 12 月 7 日（周一） · Nicolas Léonard Sadi Carnot</summary>
 <h2>热机效率的极限由什么决定？</h2>
 <p><strong>课程内容：</strong><span class="sm-course-current">经典热力学的基本定律与可逆过程；Carnot 循环与热力学温标；热力学势、Maxwell 关系与 Gibbs 自由能的平衡判据</span></p>
+<p class="sm-story-source" id="sm-carnot-supplement-link"><a href="#sm-magnetic-susceptibility-supplement">跳到课堂补充</a></p>
 <div class="sm-classroom" id="week14-2-Carnot-story">
 <h4>课堂共看</h4>
 <blockquote><p>给定高温与低温热源，所有热机的效率受到什么共同限制？</p></blockquote>
@@ -4998,6 +4999,24 @@ Section 6. The Theory of Gravitation
 <li>现代热力学背景：<a href="https://www.damtp.cam.ac.uk/user/tong/statphys/statmechhtml/S4.html" target="_blank" rel="noopener noreferrer">Tong，热力学与热机</a>。</li>
 <li>统计物理讲义：<a href="https://www.damtp.cam.ac.uk/user/tong/statphys/statphys.pdf" target="_blank" rel="noopener noreferrer">David Tong，Statistical Physics</a>。</li>
 </ul>
+<section id="sm-magnetic-susceptibility-supplement" aria-labelledby="sm-magnetic-susceptibility-supplement-title">
+<h3 id="sm-magnetic-susceptibility-supplement-title">课堂补充</h3>
+<h4>自旋磁化率随温度的变化</h4>
+<div class="sm-reading-gallery" style="max-width:840px;">
+<figure>
+<a href="teaching/2026F_SM/figures/pauli-curie-susceptibility-large.png" target="_blank" rel="noopener noreferrer" aria-label="打开原图：理想费米气体的自旋磁化率"><img data-src="teaching/2026F_SM/figures/pauli-curie-susceptibility-large.png" width="2160" height="1294" loading="lazy" decoding="async" alt="三维理想费米气体的归一化自旋磁化率。蓝线从低温泡利平台平滑下降，高温时接近红色居里虚线。"></a>
+<figcaption><strong>三维理想费米气体。</strong>固定粒子数和体积，弱场自旋磁化率在低温趋于泡利平台。升温后，蓝线逐渐接近归一化的居里极限 \(2T_F/(3T)\)，即红色虚线。</figcaption>
+</figure>
+<figure style="--sm-image-width:620px;">
+<a href="teaching/2026F_SM/figures/liquid-helium-3-susceptibility.png" target="_blank" rel="noopener noreferrer" aria-label="打开原图：液态氦-3 的核自旋磁化率"><img data-src="teaching/2026F_SM/figures/liquid-helium-3-susceptibility.png" width="1200" height="945" loading="lazy" decoding="async" alt="加压液态氦-3 的归一化核自旋磁化率。黑点是核磁共振数据，实线是三维理想费米气体拟合。磁化率在低温趋于平台，升温后下降。"></a>
+<figcaption><strong>液态氦-3 的核自旋磁化率。</strong>在 \(20.5\,\mathrm{atm}\) 下，核磁共振数据（黑点）在低温趋于泡利型平台，较高温时接近居里定律 \(\chi\propto 1/T\)。实线是三维理想费米气体拟合，有效费米温度约为 \(0.30\,\mathrm{K}\)。零温点由外推得到。<span class="sm-media-credit"><a href="https://www.osti.gov/servlets/purl/1895111#page=7" target="_blank" rel="noopener noreferrer">图源：Johnston，图 3</a> · <a href="https://journals.aps.org/pr/abstract/10.1103/PhysRev.128.509" target="_blank" rel="noopener noreferrer">原始实验：Thomson、Meyer 与 Adams（1962）</a></span></figcaption>
+</figure>
+<figure style="--sm-image-width:520px;">
+<a href="teaching/2026F_SM/figures/gadolinium-ethyl-sulfate-curie.png" target="_blank" rel="noopener noreferrer" aria-label="打开原图：乙基硫酸钆的居里定律实验"><img data-src="teaching/2026F_SM/figures/gadolinium-ethyl-sulfate-curie.png" width="1680" height="1838" loading="lazy" decoding="async" alt="乙基硫酸钆的摩尔磁化率倒数随温度增长，实验点近似落在经过原点的直线上。"></a>
+<figcaption><strong>乙基硫酸钆的居里定律实验。</strong>纵轴是摩尔磁化率的倒数 \(1/\chi_M\)。实验点接近过原点的直线，对应 \(\chi_M\propto 1/T\)。磁响应来自钆离子的局域磁矩。<span class="sm-media-credit"><a href="https://www.nature.com/articles/112226a0" target="_blank" rel="noopener noreferrer">Jackson 与 Kamerlingh Onnes 的实验报道</a> · <a href="https://lampz.tugraz.at/~hadley/ss2/lectures20/paramagnetism.pdf#page=7" target="_blank" rel="noopener noreferrer">图源：Graz University of Technology 讲义</a></span></figcaption>
+</figure>
+</div>
+</section>
 </details>
 <p><a href="#sm-story-index">返回故事目录</a> · <a href="#week14-1-Onsager-story">上一次故事</a> · <a href="#week15-1-Parisi-story">下一次故事</a></p></details>
 <details id="sm-story-12-21" class="sm-story sm-story-expanded" data-sm-release="2026-12-21" hidden data-sm-lesson-date="2026-12-09">
@@ -8507,23 +8526,23 @@ Section 6. The Theory of Gravitation
       {
         "heading": "同步加速器的相位稳定性",
         "lines": [
-          "1944 年，苏联的 Veksler 率先提出相位稳定性。粒子提早或迟到一点，多次加速后仍可保持在同一束团里。",
-          "1945 年，美国的 McMillan 独立提出同一原理。他后来写信告诉 Veksler，当时没看到苏联期刊上的论文。"
+          "1944 年苏联 Veksler 首先提出，1945 年美国 McMillan 独立得到。相位稳定让粒子保持成束，成为现代同步加速器的基础。",
+          "两人因此分享 1963 年原子和平奖。McMillan 的 1951 年诺贝尔化学奖表彰的是超铀元素研究。"
         ]
       },
       {
         "heading": "电子顺磁共振（EPR）",
         "lines": [
-          "Zavoisky 1944 年在苏联喀山测到电子自旋的共振吸收，1945 年率先发表。",
-          "牛津团队独立开展微波实验。Bagguley 和 Griffiths 在 1947 年发表结果时，已引用 Zavoisky 的工作。"
+          "苏联 Zavoisky 1944 年首次观测，1945 年发表。牛津独立开展微波实验，1947 年发表时已引用他。",
+          "后来成为研究自由基和材料缺陷的工具。Zavoisky 因此获 1957 年苏联列宁奖。"
         ]
       },
       {
         "heading": "二维拓扑相变（BKT）",
         "wide": true,
         "lines": [
-          "1970–1971 年，苏联的 Berezinskii 发表二维相变的先行研究。Kosterlitz 回忆，他和 Thouless 在英国起步时还不知道这项工作。",
-          "二人发展了涡旋解缚理论。低温时涡旋与反涡旋成对，升温后可以分开。他们在 1973 年的论文里已引用 Berezinskii。"
+          "Berezinskii 于 1970–1971 年发表先行研究。Kosterlitz 与 Thouless 起步时还不知道这一工作，独立发展了涡旋解缚理论。",
+          "该理论解释了超流薄膜中的相变，也是两人与 Haldane 共享 2016 年诺贝尔物理学奖的获奖工作之一。"
         ]
       }
     ],
@@ -8555,6 +8574,22 @@ Section 6. The Theory of Gravitation
       {
         "label": "Kosterlitz 与 Thouless 回忆在发表前得知 Berezinskii 的先行工作",
         "url": "https://garfield.library.upenn.edu/classics1991/A1991GK52600001.pdf#page=1"
+      },
+      {
+        "label": "美国国家科学院传记，1963 年原子和平奖",
+        "url": "https://www.nasonline.org/wp-content/uploads/2024/06/mcmillan-edwin.pdf#page=15"
+      },
+      {
+        "label": "McMillan 的 1951 年诺贝尔化学奖",
+        "url": "https://www.nobelprize.org/prizes/chemistry/1951/mcmillan/facts/"
+      },
+      {
+        "label": "喀山大学，Zavoisky 的电子顺磁共振发现与列宁奖",
+        "url": "https://eng.kpfu.ru/bez-rubriki/scientific-regiment-yevgeny-zavoisky-discovers-electron-paramagnetic-resonance/"
+      },
+      {
+        "label": "2016 年诺贝尔物理学奖科学背景",
+        "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2016.pdf#page=3"
       }
     ],
     "layout": "overview",
@@ -9245,19 +9280,59 @@ Section 6. The Theory of Gravitation
     ]
   },
   {
-    "title": "这本热机小书，Carnot 先请谁试读？",
+    "title": "Kelvin 买不到的书，和 Carnot 没发表的笔记",
     "layout": "overview",
     "kind": "notes",
     "incremental": false,
-    "lines": [
-      "据弟弟 Hippolyte 回忆，兄长在出版前把手稿的几段交给他试读，看看其他专业的读者能不能跟上。",
-      "回忆里还有一个会拉小提琴、琢磨音乐理论的 Carnot。后来保存这段生平和部分笔记的也是 Hippolyte。",
-      "另一个容易弄混的名字：后来同名的法国总统 Sadi Carnot 是这位热学家的侄子。"
+    "blocks": [
+      {
+        "heading": "1845 年，Kelvin 在巴黎找书",
+        "wide": true,
+        "lines": [
+          "年轻的 William Thomson（后来的 Kelvin）跑遍他想得到的巴黎书店，还是找不到 Carnot 的书。",
+          "到 1848 年，他已据 Carnot 的热机理论提出一种绝对温标，论文脚注却说，他读到的仍是 Clapeyron 对原著的转述。"
+        ]
+      },
+      {
+        "heading": "把一公斤水加热一度，需要做多少功？",
+        "wide": true,
+        "lines": [
+          "Carnot 在后来留下的笔记里估算，这大约相当于把 370 公斤的重物抬高 1 米。按今天的数值，约是 427 公斤。",
+          "他在 1824 年的书里仍沿用热质说，后来却开始把热和机械功看成可以相互转化。弟弟到 1878 年才公开这些笔记。"
+        ]
+      },
+      {
+        "heading": "《悲惨世界》的街垒那天，Carnot 在哪儿？",
+        "wide": true,
+        "lines": [
+          "1832 年巴黎六月起义当天，据弟弟回忆，Carnot 在街上拦下了一名挥刀伤人的醉酒骑兵，随后在围观者的喝彩声中离开。雨果后来把同一次起义写进了《悲惨世界》。"
+        ]
+      }
     ],
     "sources": [
       {
-        "label": "Hippolyte Carnot 的回忆与 Carnot 原著英译",
+        "label": "Kelvin 回忆在巴黎找书，《The Life of William Thomson》，第 133 页",
+        "url": "https://www.electricscotland.com/history/other/lifeofwillthom01thomrich.pdf#page=161"
+      },
+      {
+        "label": "Thomson 1848 年绝对温标论文，首页脚注",
+        "url": "https://academicweb.nd.edu/~powers/ame.20231/kelvin1848.pdf#page=1"
+      },
+      {
+        "label": "Carnot 遗稿英译与编辑的热功当量换算",
         "url": "https://www.gutenberg.org/cache/epub/78610/pg78610-images.html"
+      },
+      {
+        "label": "Carnot 遗稿 1878 年公开的历史资料",
+        "url": "https://www.mdpi.com/1099-4300/22/1/77"
+      },
+      {
+        "label": "Hippolyte Carnot 回忆兄长在拉马克将军葬礼当天的经历",
+        "url": "https://en.wikisource.org/wiki/Reflections_on_the_Motive_Power_of_Heat/Chapter_2"
+      },
+      {
+        "label": "Victor Hugo《悲惨世界》第四部，写拉马克将军葬礼与六月起义",
+        "url": "https://www.gutenberg.org/files/48734/48734-h/48734-h.htm"
       }
     ]
   }
@@ -10948,7 +11023,7 @@ window.SM_STORY_ANCHOR_ALIASES = {"#week3-1-Pockels": "#week3-1-Hopfield-Hinton"
   update();cards[current].scrollTop=0;
  }
  function readHash(){const alias=(window.SM_STORY_ANCHOR_ALIASES||{})[location.hash];if(alias)history.replaceState(null,'',alias);const old=location.hash.match(/^#sm-(reading|story|classroom)-(\d\d-\d\d)$/);const legacyCard=old?cards.find(card=>card.id==='sm-story-'+old[2]):location.hash==='#Clausius'?cards.find(card=>card.id==='sm-story-09-21'):null;if(legacyCard)history.replaceState(null,'','#'+legacyCard.querySelector(old&&old[1]!=='reading'?'.sm-classroom':'.sm-reading').id);const hash=location.hash;const i=cards.findIndex(card=>['.sm-reading','.sm-classroom'].some(selector=>'#'+card.querySelector(selector).id===hash));if(i>=0){mode=hash==='#'+cards[i].querySelector('.sm-reading').id?'read':'project';choose(i,false);return;}
-  if(['#sm-fermi-bose-gas-supplement','#sm-superfluid-helium-video','#sm-low-temperature-heat-capacity','#sm-anderson-classroom-supplement','#sm-pauli-classroom-supplement','#sm-fermi-integrals','#sm-fermi-bose-occupations','#sm-fermi-gas-original-figures'].includes(hash)){
+  if(['#sm-magnetic-susceptibility-supplement','#sm-fermi-bose-gas-supplement','#sm-superfluid-helium-video','#sm-low-temperature-heat-capacity','#sm-anderson-classroom-supplement','#sm-pauli-classroom-supplement','#sm-fermi-integrals','#sm-fermi-bose-occupations','#sm-fermi-gas-original-figures'].includes(hash)){
    const target=document.getElementById(hash.slice(1));
    const index=cards.indexOf(target?.closest('.sm-story'));
    if(index>=0){
