@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 457" width="600" height="457" role="img" aria-labelledby="title desc">
+<title id="title">从四根朝上的磁针中选两个空隙，插入五根朝下的磁针</title>
+<desc id="desc">选左、右两个空隙。第一段从一根增加到四根，第二段从四根减少到一根，每行始终有两段朝下。</desc>
+<defs>
+ <g id="up"><circle r="22" fill="#e4f2f7"/><path d="M0 12V-12M-8-4L0-12L8-4" stroke="#17678c" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/></g>
+ <g id="down"><circle r="22" fill="#ffeadb"/><path d="M0-12V12M-8 4L0 12L8 4" stroke="#bd491b" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/></g>
+ <path id="mark" d="M-9 0L0 10L9 0" fill="none" stroke="#bd491b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</defs>
+<rect width="600" height="457" fill="white"/>
+<g font-family="PingFang SC,Microsoft YaHei,sans-serif" text-anchor="middle" font-weight="600" font-size="26">
+<text x="300" y="33" fill="#245774">先选左、右两个空隙</text>
+<path d="M84 82H516" stroke="#b4c8d4" stroke-width="3"/>
+<path d="M135 82H177M423 82H465" stroke="#cc6237" stroke-width="5" stroke-linecap="round"/>
+<use xlink:href="#mark" x="156" y="56"/><use xlink:href="#mark" x="444" y="56"/>
+<text x="300" y="158" fill="#245774">五根朝下，分成两段</text>
+</g>
+<use xlink:href="#up" x="84" y="82"/>
+<use xlink:href="#up" x="228" y="82"/>
+<use xlink:href="#up" x="372" y="82"/>
+<use xlink:href="#up" x="516" y="82"/>
+<g transform="translate(0 206)"><path d="M52 0H548" stroke="#bdcdd5" stroke-width="2.5"/>
+<use xlink:href="#up" x="52"/>
+<use xlink:href="#down" x="114"/>
+<use xlink:href="#up" x="176"/>
+<use xlink:href="#up" x="238"/>
+<use xlink:href="#down" x="300"/>
+<use xlink:href="#down" x="362"/>
+<use xlink:href="#down" x="424"/>
+<use xlink:href="#down" x="486"/>
+<use xlink:href="#up" x="548"/>
+<path d="M100 29 H128" stroke="#c45928" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M286 29 H500" stroke="#c45928" stroke-width="3.6" stroke-linecap="round"/>
+</g>
+<g transform="translate(0 277)"><path d="M52 0H548" stroke="#bdcdd5" stroke-width="2.5"/>
+<use xlink:href="#up" x="52"/>
+<use xlink:href="#down" x="114"/>
+<use xlink:href="#down" x="176"/>
+<use xlink:href="#up" x="238"/>
+<use xlink:href="#up" x="300"/>
+<use xlink:href="#down" x="362"/>
+<use xlink:href="#down" x="424"/>
+<use xlink:href="#down" x="486"/>
+<use xlink:href="#up" x="548"/>
+<path d="M100 29 H190" stroke="#c45928" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M348 29 H500" stroke="#c45928" stroke-width="3.6" stroke-linecap="round"/>
+</g>
+<g transform="translate(0 348)"><path d="M52 0H548" stroke="#bdcdd5" stroke-width="2.5"/>
+<use xlink:href="#up" x="52"/>
+<use xlink:href="#down" x="114"/>
+<use xlink:href="#down" x="176"/>
+<use xlink:href="#down" x="238"/>
+<use xlink:href="#up" x="300"/>
+<use xlink:href="#up" x="362"/>
+<use xlink:href="#down" x="424"/>
+<use xlink:href="#down" x="486"/>
+<use xlink:href="#up" x="548"/>
+<path d="M100 29 H252" stroke="#c45928" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M410 29 H500" stroke="#c45928" stroke-width="3.6" stroke-linecap="round"/>
+</g>
+<g transform="translate(0 419)"><path d="M52 0H548" stroke="#bdcdd5" stroke-width="2.5"/>
+<use xlink:href="#up" x="52"/>
+<use xlink:href="#down" x="114"/>
+<use xlink:href="#down" x="176"/>
+<use xlink:href="#down" x="238"/>
+<use xlink:href="#down" x="300"/>
+<use xlink:href="#up" x="362"/>
+<use xlink:href="#up" x="424"/>
+<use xlink:href="#down" x="486"/>
+<use xlink:href="#up" x="548"/>
+<path d="M100 29 H314" stroke="#c45928" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M472 29 H500" stroke="#c45928" stroke-width="3.6" stroke-linecap="round"/>
+</g>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 796 482" width="796" height="482" role="img" aria-labelledby="title desc">
+<title id="title">同样十六个自旋，排成环与排成方格的零点</title><desc id="desc">两图均在磁逸度平面。十六个零点分别用实心点表示，正实轴上的空心点表示零场。橙色虚弧内，一维环链在给定温度下没有零点。</desc>
+<rect width="796" height="482" fill="#fff"/>
+<g fill="#17384c" font-family="Helvetica Neue, Arial, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="193" y="40" text-anchor="middle" font-size="34" font-weight="640" fill="#17384c">一维环链</text>
+<path d="M19 237L370 237" fill="none" stroke="#d1dfe4" stroke-width="2.7"/>
+<path d="M193 71L193 403" fill="none" stroke="#d1dfe4" stroke-width="2.7"/>
+<path d="M361 230l12 7-12 7Z M186 80l7-12 7 12Z" fill="#50687a"/>
+<circle cx="193.00" cy="237.00" r="147" fill="none" stroke="#9cb6c2" stroke-width="3"/>
+<path d="M313.3 152.6A147 147 0 0 1 313.3 321.4" stroke="#bf501d" stroke-width="6.5" fill="none" stroke-dasharray="11 7"/>
+<circle cx="48.57" cy="264.36" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="68.53" cy="315.20" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="105.40" cy="355.05" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="153.59" cy="378.62" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="205.74" cy="383.45" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="253.92" cy="370.78" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="290.80" cy="346.74" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="310.76" cy="324.99" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="310.76" cy="149.01" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="290.80" cy="127.26" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="253.92" cy="103.22" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="205.74" cy="90.55" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="153.59" cy="95.38" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="105.40" cy="118.95" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="68.53" cy="158.80" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="48.57" cy="209.64" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="340.00" cy="237.00" r="6.5" fill="#fff" stroke="#17384c" stroke-width="3.3"/>
+<text x="360" y="266" text-anchor="middle" font-size="26" font-weight="600" fill="#17384c">1</text>
+<text x="591" y="40" text-anchor="middle" font-size="34" font-weight="640" fill="#17384c">二维方格</text>
+<path d="M417 237L768 237" fill="none" stroke="#d1dfe4" stroke-width="2.7"/>
+<path d="M591 71L591 403" fill="none" stroke="#d1dfe4" stroke-width="2.7"/>
+<path d="M759 230l12 7-12 7Z M584 80l7-12 7 12Z" fill="#50687a"/>
+<circle cx="591.00" cy="237.00" r="147" fill="none" stroke="#9cb6c2" stroke-width="3"/>
+<circle cx="446.76" cy="265.34" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="468.20" cy="317.80" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="507.95" cy="358.29" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="560.20" cy="380.74" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="617.30" cy="381.63" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="670.70" cy="360.52" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="712.20" cy="320.19" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="735.02" cy="266.44" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="735.02" cy="207.56" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="712.20" cy="153.81" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="670.70" cy="113.48" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="617.30" cy="92.37" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="560.20" cy="93.26" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="507.95" cy="115.71" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="468.20" cy="156.20" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="446.76" cy="208.66" r="8.5" fill="#126689" stroke="#fff" stroke-width="1.6"/>
+<circle cx="738.00" cy="237.00" r="6.5" fill="#fff" stroke="#17384c" stroke-width="3.3"/>
+<text x="758" y="266" text-anchor="middle" font-size="26" font-weight="600" fill="#17384c">1</text>
+<text x="193" y="456" text-anchor="middle" font-size="27" font-weight="650" fill="#bf501d">虚弧内没有零点</text>
+<text x="591" y="456" text-anchor="middle" font-size="27" font-weight="620" fill="#126689">最近的零点更靠近 1</text>
+</g></svg>

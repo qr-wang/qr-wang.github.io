@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="386" viewBox="0 0 620 386" role="img">
+<title>平面细棒的排除面积</title><desc>蓝棒固定，橙棒保持给定方向。若橙棒中心落在浅红色平行四边形内，两棒就会相交。</desc>
+<rect width="620" height="386" fill="#fff"/>
+<text x="155" y="48" fill="#226e93" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="27" font-weight="600">几乎垂直</text>
+<polygon points="61.85,276.48 209.85,276.48 248.15,133.52 100.15,133.52" stroke="#cb7356" stroke-width="2" stroke-dasharray="6 4" fill="#fbe3d2"/>
+<path d="M81 205h148" stroke="#19678d" stroke-width="8" stroke-linecap="round"/>
+<path d="M61.85 276.48 L100.15 133.52" stroke="#be531d" stroke-width="3" opacity=".45" stroke-linecap="round"/>
+<path d="M209.85 276.48 L248.15 133.52" stroke="#be531d" stroke-width="3" opacity=".45" stroke-linecap="round"/>
+<path d="M135.85 276.48 L174.15 133.52" stroke="#c34913" stroke-width="7" stroke-linecap="round"/><circle cx="155" cy="205" r="7" stroke="white" stroke-width="3" fill="#a43d15"/>
+<text x="465" y="48" fill="#226e93" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="27" font-weight="600">接近平行</text>
+<polygon points="319.20,222.90 467.20,222.90 610.80,187.10 462.80,187.10" stroke="#cb7356" stroke-width="2" stroke-dasharray="6 4" fill="#fbe3d2"/>
+<path d="M391 205h148" stroke="#19678d" stroke-width="8" stroke-linecap="round"/>
+<path d="M319.20 222.90 L462.80 187.10" stroke="#be531d" stroke-width="3" opacity=".45" stroke-linecap="round"/>
+<path d="M467.20 222.90 L610.80 187.10" stroke="#be531d" stroke-width="3" opacity=".45" stroke-linecap="round"/>
+<path d="M393.20 222.90 L536.80 187.10" stroke="#c34913" stroke-width="7" stroke-linecap="round"/><circle cx="465" cy="205" r="7" stroke="white" stroke-width="3" fill="#a43d15"/>
+<text x="310" y="352" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="22" fill="#864025" text-anchor="middle">橙棒的中心落在阴影内，两棒就会相交</text></svg>

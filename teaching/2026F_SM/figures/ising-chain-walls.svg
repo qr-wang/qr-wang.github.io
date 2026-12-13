@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 430" width="620" height="430" role="img"><title>一维链上两段不同长度的翻转</title>
+<defs>
+ <g id="up"><circle r="18" fill="#e5f3f9"/><path d="M0 11V-11M-7-4L0-11L7-4" stroke="#17678c" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+ <g id="dn"><circle r="18" fill="#ffe9d9"/><path d="M0-11V11M-7 4L0 11L7 4" stroke="#be491b" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+ </defs><rect width="100%" height="100%" fill="white"/>
+<text x="310" y="47" text-anchor="middle" font-size="25" font-weight="600" fill="#245774" font-family="PingFang SC, Microsoft YaHei, sans-serif">翻转一个自旋</text>
+<path d="M16 114L604 114" stroke="#b2c4cc" fill="none" stroke-width="2" stroke-linecap="round"/>
+<path d="M271 114L295 114" stroke="#bc4616" fill="none" stroke-width="5" stroke-linecap="round"/>
+<path d="M283 74v82" stroke="#be491b" stroke-width="3" stroke-dasharray="6 5"/>
+<path d="M325 114L349 114" stroke="#bc4616" fill="none" stroke-width="5" stroke-linecap="round"/>
+<path d="M337 74v82" stroke="#be491b" stroke-width="3" stroke-dasharray="6 5"/>
+<use href="#up" x="40" y="114"/>
+<use href="#up" x="94" y="114"/>
+<use href="#up" x="148" y="114"/>
+<use href="#up" x="202" y="114"/>
+<use href="#up" x="256" y="114"/>
+<use href="#dn" x="310" y="114"/>
+<use href="#up" x="364" y="114"/>
+<use href="#up" x="418" y="114"/>
+<use href="#up" x="472" y="114"/>
+<use href="#up" x="526" y="114"/>
+<use href="#up" x="580" y="114"/>
+<text x="310" y="190" text-anchor="middle" font-size="23" font-weight="600" fill="#a33d11" font-family="PingFang SC, Microsoft YaHei, sans-serif">两条反平行键</text>
+<text x="310" y="244" text-anchor="middle" font-size="25" font-weight="600" fill="#245774" font-family="PingFang SC, Microsoft YaHei, sans-serif">翻转七个自旋</text>
+<path d="M16 311L604 311" stroke="#b2c4cc" fill="none" stroke-width="2" stroke-linecap="round"/>
+<path d="M109 311L133 311" stroke="#bc4616" fill="none" stroke-width="5" stroke-linecap="round"/>
+<path d="M121 271v82" stroke="#be491b" stroke-width="3" stroke-dasharray="6 5"/>
+<path d="M487 311L511 311" stroke="#bc4616" fill="none" stroke-width="5" stroke-linecap="round"/>
+<path d="M499 271v82" stroke="#be491b" stroke-width="3" stroke-dasharray="6 5"/>
+<use href="#up" x="40" y="311"/>
+<use href="#up" x="94" y="311"/>
+<use href="#dn" x="148" y="311"/>
+<use href="#dn" x="202" y="311"/>
+<use href="#dn" x="256" y="311"/>
+<use href="#dn" x="310" y="311"/>
+<use href="#dn" x="364" y="311"/>
+<use href="#dn" x="418" y="311"/>
+<use href="#dn" x="472" y="311"/>
+<use href="#up" x="526" y="311"/>
+<use href="#up" x="580" y="311"/>
+<text x="310" y="387" text-anchor="middle" font-size="23" font-weight="600" fill="#a33d11" font-family="PingFang SC, Microsoft YaHei, sans-serif">两条反平行键</text>
+<path d="M25 218L595 218" stroke="#dce7ed" fill="none" stroke-width="1" stroke-linecap="round"/></svg>

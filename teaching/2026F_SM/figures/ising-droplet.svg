@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 430" width="620" height="430" role="img"><title>二维方格中的翻转畴</title>
+<defs>
+ <g id="up"><circle r="18" fill="#e5f3f9"/><path d="M0 11V-11M-7-4L0-11L7-4" stroke="#17678c" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+ <g id="dn"><circle r="18" fill="#ffe9d9"/><path d="M0-11V11M-7 4L0 11L7 4" stroke="#be491b" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+ </defs><rect width="100%" height="100%" fill="white"/>
+<text x="310" y="40" text-anchor="middle" font-size="25" font-weight="600" fill="#245774" font-family="PingFang SC, Microsoft YaHei, sans-serif">翻转一块正方形区域</text>
+<path d="M67 83L553 83" stroke="#b2c4cc" fill="none" stroke-width="2" stroke-linecap="round"/>
+<path d="M90 65L90 365" stroke="#b2c4cc" fill="none" stroke-width="2" stroke-linecap="round"/>
+<path d="M134 65L134 365" stroke="#b2c4cc" fill="none" stroke-width="2" stroke-linecap="round"/>
+<path d="M178 65L178 365" stroke="#b2c4cc" fill="none" stroke-width="2" stroke-linecap="round"/>
+<path d="M222 65L222 365" stroke="#b2c4cc" fill="none" stroke-width="2" stroke-linecap="round"/>
+<path d="M266 65L266 365" stroke="#b2c4cc" fill="none" stroke-width="2" stroke-linecap="round"/>
+<path d="M310 65L310 365" stroke="#b2c4cc" fill="none" stroke-width="2" stroke-linecap="round"/>
+<path d="M354 65L354 365" stroke="#b2c4cc" fill="none" stroke-width="2" stroke-linecap="round"/>
+<path d="M398 65L398 365" stroke="#b2c4cc" fill="none" stroke-width="2" stroke-linecap="round"/>
+<path d="M442 65L442 365" stroke="#b2c4cc" fill="none" stroke-width="2" stroke-linecap="round"/>
+<path d="M486 65L486 365" stroke="#b2c4cc" fill="none" stroke-width="2" stroke-linecap="round"/>
+<path d="M530 65L530 365" stroke="#b2c4cc" fill="none" stroke-width="2" stroke-linecap="round"/>
+<path d="M67 127L553 127" stroke="#b2c4cc" fill="none" stroke-width="2" stroke-linecap="round"/>
+<path d="M67 171L553 171" stroke="#b2c4cc" fill="none" stroke-width="2" stroke-linecap="round"/>
+<path d="M67 215L553 215" stroke="#b2c4cc" fill="none" stroke-width="2" stroke-linecap="round"/>
+<path d="M67 259L553 259" stroke="#b2c4cc" fill="none" stroke-width="2" stroke-linecap="round"/>
+<path d="M67 303L553 303" stroke="#b2c4cc" fill="none" stroke-width="2" stroke-linecap="round"/>
+<path d="M67 347L553 347" stroke="#b2c4cc" fill="none" stroke-width="2" stroke-linecap="round"/>
+<use href="#up" x="90" y="83"/>
+<use href="#up" x="134" y="83"/>
+<use href="#up" x="178" y="83"/>
+<use href="#up" x="222" y="83"/>
+<use href="#up" x="266" y="83"/>
+<use href="#up" x="310" y="83"/>
+<use href="#up" x="354" y="83"/>
+<use href="#up" x="398" y="83"/>
+<use href="#up" x="442" y="83"/>
+<use href="#up" x="486" y="83"/>
+<use href="#up" x="530" y="83"/>
+<use href="#up" x="90" y="127"/>
+<use href="#up" x="134" y="127"/>
+<use href="#up" x="178" y="127"/>
+<use href="#up" x="222" y="127"/>
+<use href="#up" x="266" y="127"/>
+<use href="#up" x="310" y="127"/>
+<use href="#up" x="354" y="127"/>
+<use href="#up" x="398" y="127"/>
+<use href="#up" x="442" y="127"/>
+<use href="#up" x="486" y="127"/>
+<use href="#up" x="530" y="127"/>
+<use href="#up" x="90" y="171"/>
+<use href="#up" x="134" y="171"/>
+<use href="#up" x="178" y="171"/>
+<use href="#up" x="222" y="171"/>
+<use href="#dn" x="266" y="171"/>
+<use href="#dn" x="310" y="171"/>
+<use href="#dn" x="354" y="171"/>
+<use href="#up" x="398" y="171"/>
+<use href="#up" x="442" y="171"/>
+<use href="#up" x="486" y="171"/>
+<use href="#up" x="530" y="171"/>
+<use href="#up" x="90" y="215"/>
+<use href="#up" x="134" y="215"/>
+<use href="#up" x="178" y="215"/>
+<use href="#up" x="222" y="215"/>
+<use href="#dn" x="266" y="215"/>
+<use href="#dn" x="310" y="215"/>
+<use href="#dn" x="354" y="215"/>
+<use href="#up" x="398" y="215"/>
+<use href="#up" x="442" y="215"/>
+<use href="#up" x="486" y="215"/>
+<use href="#up" x="530" y="215"/>
+<use href="#up" x="90" y="259"/>
+<use href="#up" x="134" y="259"/>
+<use href="#up" x="178" y="259"/>
+<use href="#up" x="222" y="259"/>
+<use href="#dn" x="266" y="259"/>
+<use href="#dn" x="310" y="259"/>
+<use href="#dn" x="354" y="259"/>
+<use href="#up" x="398" y="259"/>
+<use href="#up" x="442" y="259"/>
+<use href="#up" x="486" y="259"/>
+<use href="#up" x="530" y="259"/>
+<use href="#up" x="90" y="303"/>
+<use href="#up" x="134" y="303"/>
+<use href="#up" x="178" y="303"/>
+<use href="#up" x="222" y="303"/>
+<use href="#up" x="266" y="303"/>
+<use href="#up" x="310" y="303"/>
+<use href="#up" x="354" y="303"/>
+<use href="#up" x="398" y="303"/>
+<use href="#up" x="442" y="303"/>
+<use href="#up" x="486" y="303"/>
+<use href="#up" x="530" y="303"/>
+<use href="#up" x="90" y="347"/>
+<use href="#up" x="134" y="347"/>
+<use href="#up" x="178" y="347"/>
+<use href="#up" x="222" y="347"/>
+<use href="#up" x="266" y="347"/>
+<use href="#up" x="310" y="347"/>
+<use href="#up" x="354" y="347"/>
+<use href="#up" x="398" y="347"/>
+<use href="#up" x="442" y="347"/>
+<use href="#up" x="486" y="347"/>
+<use href="#up" x="530" y="347"/>
+<rect x="244" y="149" width="132" height="132" fill="none" stroke="#be491b" stroke-width="3.5" stroke-dasharray="7 4"/>
+<text x="310" y="407" text-anchor="middle" font-size="22" font-weight="600" fill="#a33d11" font-family="PingFang SC, Microsoft YaHei, sans-serif">沿虚线数一圈，穿过十二条反平行键</text></svg>
