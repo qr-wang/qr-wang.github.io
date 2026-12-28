@@ -4,12 +4,12 @@
 <head>
 
 <meta charset="utf-8">
-<!-- 教师开关：课表、人物正文和投影展示至 12 月 21 日。 -->
+<!-- 教师开关：课表展示至 12 月 30 日，人物正文和投影展示至 12 月 28 日。 -->
 <script id="sm-release-config">
 const SHOW_ALL_CONTENT = true;
 // 固定展示范围；故事日期键沿用原材料 ID，与当前课表日期分别管理。
-const SCHEDULE_THROUGH = "2026-12-21";
-const STORY_THROUGH = "2026-12-21";
+const SCHEDULE_THROUGH = "2026-12-30";
+const STORY_THROUGH = "2026-12-28";
 const VISIBLE_STORY_DATES = ["09-16", "09-21", "09-23", "09-28", "09-30", "10-12", "10-14", "11-25", "10-28", "11-16", "11-18", "11-04", "11-23", "11-30", "10-21", "12-02", "12-09", "11-11", "11-29", "12-07", "12-16", "10-19", "12-11", "12-14", "12-28", "11-02"];
 const HIDDEN_STORY_DATES = [];
 const EARLY_STORY_DATES = [];
@@ -931,6 +931,7 @@ html.sm-wide-screen {background:#151515;overflow:hidden;}
 .sm-project .sm-portrait-pair img {width:145px;height:185px;}
 #sm-stories .sm-story-page p {text-indent:0;}
 .sm-wide-screen .sm-project #sm-stories #sm-story-11-02 .sm-page-yang-lee-zeros .sm-boltzmann-equation {font-size:27px;}
+.sm-project #sm-stories #sm-story-11-02 .sm-page-yang-lee-zeros .sm-boltzmann-equation mjx-container[jax="SVG"] > svg {max-width:100%;height:auto;}
 #sm-stories .sm-story-setting {font-size:18px;color:rgba(34,110,147,1);letter-spacing:.04em;margin:0 0 12px;}
 #sm-stories .sm-story-lead {font-size:32px;line-height:1.5;font-weight:500;margin:0 0 22px;}
 #sm-stories .sm-story-beats p {font-size:25px;line-height:1.6;margin:10px 0;}
@@ -1380,7 +1381,7 @@ section.sm-attendance.sm-attendance-compact img {left:-34.375%;top:-48.4375%;wid
 #sm-low-temperature-heat-capacity, :is(#sm-anderson-classroom-supplement, #sm-pauli-classroom-supplement) > h3 {color:#000;}
 #sm-low-temperature-heat-capacity .sm-reading-gallery, #sm-fermi-bose-occupations .sm-reading-gallery {max-width:920px;}
 #sm-fermi-integrals .sm-gallery-pair {max-width:1120px;}
-.sm-project :is(#sm-anderson-classroom-supplement, #sm-anderson-supplement-link, #sm-pauli-classroom-supplement, #sm-pauli-supplement-link, #sm-carnot-supplement-link) {display:none;}
+.sm-project :is(#sm-anderson-classroom-supplement, #sm-anderson-supplement-link, #sm-pauli-classroom-supplement, #sm-pauli-supplement-link, #sm-carnot-supplement-link, #sm-lee-yang-chain-supplement) {display:none;}
 #sm-debye-heat-capacity-supplement .sm-reading-gallery img {max-height:none;object-fit:contain;}
 /* Closing lectures: keep full-page text legible on the classroom screen. */
 .sm-wide-screen .sm-project #sm-stories .sm-phase-story .sm-page-biography .sm-story-beats p {line-height:1.45;margin:8px 0;}
@@ -1973,7 +1974,7 @@ Section 6. The Theory of Gravitation
 
 <!-- BEGIN STATMECH STORIES 2026 -->
 <section id="sm-stories">
-<p id="sm-schedule-note">下表列出已开放的课程。 <span class="sm-schedule-mobile-hint">手机上可左右滑动查看完整表格。</span></p>
+<p id="sm-schedule-note"><span class="sm-schedule-mobile-hint">手机上可左右滑动查看完整表格。</span></p>
 <span id="sm-story-index" hidden></span>
 <table id="sm-course-schedule"><colgroup><col style="width:24%"><col style="width:52%"><col style="width:24%"></colgroup><thead><tr><th scope="col">周次与日期</th><th scope="col">上课内容</th><th scope="col">人物与材料</th></tr></thead><tbody>
 <tr data-sm-release="2026-09-14"><td>第 1 周周一，9 月 14 日</td><td><a href="teaching/2026F_SM/intro.pdf" target="_blank" rel="noopener noreferrer">统计力学导论</a></td><td></td></tr>
@@ -2006,7 +2007,7 @@ Section 6. The Theory of Gravitation
 <tr data-sm-release="2026-12-16"><td>第 14 周周三，12 月 16 日</td><td><div class="sm-course-current">二维 Ising 模型的高低温展开与 Peierls 论证；Kramers–Wannier 对偶、临界温度与热容的对数发散</div><div class="sm-course-previous">调整前：Landau 理论、序参量、临界指数与普适性</div><div class="sm-course-previous">原计划：Carnot 循环、第二定律与热力学势</div></td><td><div class="sm-person-current">Lars Onsager<br><a href="#week14-1-Onsager">课后阅读</a> / <a href="#week14-1-Onsager-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Leo Philip Kadanoff</div></td></tr>
 <tr data-sm-release="2026-12-21"><td>第 15 周周一，12 月 21 日</td><td><div class="sm-course-current">平均场与高维极限；Landau 理论与临界指数；Landau–Ginzburg 自由能、畴壁与关联长度</div><div class="sm-course-previous">调整前：补充：一维近邻 Ising 模型的转移矩阵解与有限温度下无相变</div><div class="sm-course-previous">原计划：相平衡、Clapeyron 关系与热力学应用</div></td><td><div class="sm-person-current">Kenneth Geddes Wilson<br><a href="#week16-1-Wilson">课后阅读</a> / <a href="#week16-1-Wilson-story" data-sm-project>全屏投影</a></div><div class="sm-person-previous">原计划：Rodney James Baxter</div></td></tr>
 <tr data-sm-release="2026-12-23"><td>第 15 周周三，12 月 23 日</td><td><div class="sm-course-current">后半学期复习</div><div class="sm-course-previous">调整前：补充：二维 Ising 模型；Peierls 论证、Kramers-Wannier 对偶与临界温度</div><div class="sm-course-previous">原计划：相变、临界现象；Ising 模型与平均场理论</div></td><td></td></tr>
-<tr data-sm-release="2026-12-28"><td>第 16 周周一，12 月 28 日</td><td><div class="sm-course-current">Lee–Yang 圆定理与一维 Ising 链的零点；从 Potts 模型的簇与闭环到 Jones 多项式、Hopf 链环（不列入期末考试范围）</div><div class="sm-course-previous">原计划：Landau 理论、序参量、临界指数与普适性</div></td><td><div class="sm-person-current">杨振宁、李政道<br><a href="#week8-1-Yang-Lee">课后阅读</a> / <a href="#week8-1-Yang-Lee-story" data-sm-project>全屏投影</a></div></td></tr>
+<tr data-sm-release="2026-12-28"><td>第 16 周周一，12 月 28 日</td><td><div class="sm-course-current">Ising 模型的平均场理论、自洽方程与临界指数；Lee–Yang 圆定理与一维 Ising 链的零点</div><div class="sm-course-previous">原计划：Landau 理论、序参量、临界指数与普适性</div></td><td><div class="sm-person-current">杨振宁、李政道<br><a href="#week8-1-Yang-Lee">课后阅读</a> / <a href="#week8-1-Yang-Lee-story" data-sm-project>全屏投影</a></div></td></tr>
 <tr data-sm-release="2026-12-30"><td>第 16 周周三，12 月 30 日</td><td><div class="sm-course-current">期末考试</div><div class="sm-course-previous">原计划：拓展专题</div></td><td></td></tr>
 </tbody></table>
 <details id="sm-story-09-16" class="sm-story" data-sm-release="2026-09-16" hidden>
@@ -3459,23 +3460,39 @@ Section 6. The Theory of Gravitation
 <details id="sm-story-11-02" class="sm-story sm-story-expanded sm-phase-story" data-sm-release="2026-11-02" hidden data-sm-lesson-date="2026-12-28">
 <summary>26 · 12 月 28 日（周一） · 杨振宁、李政道</summary>
 <h2>两个自旋、一个圆，和爱因斯坦桌上的两篇论文</h2>
-<p><strong>课程内容：</strong><span class="sm-course-current">Lee–Yang 圆定理与一维 Ising 链的零点；从 Potts 模型的簇与闭环到 Jones 多项式、Hopf 链环（不列入期末考试范围）</span></p>
+<p><strong>课程内容：</strong><span class="sm-course-current">Ising 模型的平均场理论、自洽方程与临界指数；Lee–Yang 圆定理与一维 Ising 链的零点</span></p>
 <div class="sm-classroom" id="week8-1-Yang-Lee-story">
 <h4>课堂共看</h4>
 <blockquote><p>配分函数的每一项都大于零，为什么两位年轻人偏要去找它的零点？</p></blockquote>
 <ul><li>从一条键的四种排法出发，自己算出一对复根。</li><li>比较十六个自旋排成环和方格时，离零场最近的根在哪里。</li><li>从一本没能直接帮上忙的数学书，讲到爱因斯坦办公室里的一次长谈。</li></ul>
 </div>
+<section id="sm-lee-yang-chain-supplement" aria-labelledby="sm-lee-yang-chain-title">
+<h3>课堂补充</h3>
+<h4 id="sm-lee-yang-chain-title">周期伊辛链的 Lee–Yang 零点</h4>
+<p>对含 \(N\) 个自旋的周期链，取 \(K=\beta J\)、\(a=e^{-2K}\) 和磁逸度 \(z=e^{-2\beta B}\)。表中列出归一化配分函数多项式 \(e^{-NK}P_N(z)\)，以及零点与正实轴的最小夹角 \(\phi_{\min}\)。点击表格或图片可查看高清版本。</p>
+<div class="sm-reading-gallery" style="max-width:900px">
+<figure>
+<a href="teaching/2026F_SM/figures/lee-yang-chain-polynomials.png" target="_blank" rel="noopener noreferrer"><img src="teaching/2026F_SM/figures/lee-yang-chain-polynomials.png" width="1944" height="508" loading="lazy" decoding="async" alt="周期链在 N 等于 3、4、5、10、20、50、100、1000 时的配分函数多项式和五组最小零点夹角"></a>
+<figcaption>不同链长的配分函数多项式与最小夹角。摘自课程讲义第 44 页。</figcaption>
+</figure>
+<figure>
+<a href="teaching/2026F_SM/figures/lee-yang-chain-zeros.png" target="_blank" rel="noopener noreferrer"><img src="teaching/2026F_SM/figures/lee-yang-chain-zeros.png" width="1944" height="676" loading="lazy" decoding="async" alt="五组 a 值和九种链长的 Lee–Yang 零点。红点在单位圆上，正实轴附近留有缺口"></a>
+<figcaption>每一行固定 \(a\)，每一列固定 \(N\)。红点为零点，正实轴上的空心点为零场 \(z=1\)。</figcaption>
+</figure>
+</div>
+<p>固定 \(T&gt;0\) 时，随 \(N\to\infty\)，最小夹角趋于 \(2\arcsin a&gt;0\)。因此零点仍与零场点 \(z=1\) 隔着一段圆弧，周期伊辛链在正温下没有零场相变。</p>
+</section>
 <details id="week8-1-Yang-Lee" class="sm-reading sm-reading-promoted"><summary>课后详读 · 完整故事与资料出处</summary>
 <section class="sm-biography-reading">
 <h3>人物简介</h3>
-<p>1952 年，普林斯顿高等研究院的两位年轻物理学家接到 Bruria Kaufman 捎来的口信。爱因斯坦读了他们的两篇论文，想请他们去聊聊。那时离他们提出著名的宇称问题还有四年，桌上的两篇文章讲的是这门课的主题，<strong>相变</strong>。</p>
+<p>杨振宁和李政道都在战时的昆明读过书，后来先后到了芝加哥，又在普林斯顿合作。今天会用到他们的一项发现。从几个自旋的配分函数开始算，零点竟排成一个圆。几年后，他们换了一道题，问弱衰变在镜子里会不会照常发生。</p>
 <div class="sm-reading-gallery"><figure style="--sm-image-width:490px;"><a href="teaching/2026F_SM/figures/chandra-yang-lee-uchicago-apf1-03706.jpg" target="_blank" rel="noopener noreferrer"><img loading="lazy" data-src="teaching/2026F_SM/figures/chandra-yang-lee-uchicago-apf1-03706.jpg" alt="杨振宁与李政道站在黑板前的合影"></a><figcaption>杨振宁（左）和李政道（右）在黑板前。合影由芝加哥大学图书馆收藏。<span class="sm-media-credit"><a href="https://photoarchive.lib.uchicago.edu/db.xqy?one=apf1-03706.xml" target="_blank" rel="noopener noreferrer">芝加哥大学图书馆，档案 apf1-03706</a></span></figcaption></figure></div>
 <h4>杨振宁（Chen Ning Yang，1922–2025）</h4>
-<p>杨振宁生于合肥，少年时在北平读书。在西南联大，他随吴大猷研究分子光谱与对称性，又跟随王竹溪学习统计力学。这两条线索贯穿了他后来的工作。</p>
+<p>杨振宁小时候在北平读书，父亲杨武之教数学。到了西南联大，吴大猷带他从分子光谱辨认对称性，王竹溪则把他领进统计力学。多年后，他在粒子理论和相变问题之间来回走动，这两门课都用上了。</p>
 <p>1948 年，他在芝加哥大学随 Edward Teller 获得博士学位，也深受 Enrico Fermi 影响。1949 年进入普林斯顿高等研究院，1955 年成为教授。1966 年，他到石溪主持新成立的理论物理研究所，1999 年荣休。晚年在清华从事教学和研究。</p>
 <h4>李政道（Tsung-Dao Lee，1926–2024）</h4>
-<p>李政道生于上海。抗战期间，他先后在浙江大学和西南联大学习。1946 年赴芝加哥，1950 年在 Fermi 指导下取得博士学位，研究白矮星中的氢和能量来源。</p>
-<p>在伯克利工作一年后，1951 年他到普林斯顿高等研究院，与杨振宁一起研究统计力学。1953 年起在哥伦比亚大学任教，1956 年升为教授。1957 年，两人因对<strong>宇称规律的深入研究</strong>共同获得诺贝尔物理学奖。</p>
+<p>抗战期间，李政道先在浙江大学读书，后来到了昆明，在西南联大跟吴大猷、叶企孙等老师学习。1946 年赴芝加哥时，他还没有拿到大学学位。费米让他从熟悉的物理出发，亲手去算恒星内部是什么样。1950 年，他以白矮星的研究获得博士学位。</p>
+<p>李政道在伯克利工作一年，1951 年到普林斯顿高等研究院，和杨振宁一起研究统计力学。1953 年他去了哥伦比亚大学，1956 年升为教授。次年，两人因研究宇称规律共同获得诺贝尔物理学奖。后来，他又推动用高能重离子碰撞研究高温物质。</p>
 <p class="sm-story-source"><strong>生平依据</strong>　<a href="https://xsg.tsinghua.edu.cn/info/1004/1823.htm" target="_blank" rel="noopener noreferrer">清华校史馆，《杨振宁九十自述》</a>、<a href="https://www.columbia.edu/cu/physics/pdf-files/TDLeeBiographicalSketch.pdf" target="_blank" rel="noopener noreferrer">哥伦比亚大学，李政道生平与工作</a>、<a href="https://www.nobelprize.org/prizes/physics/1957/lee/biographical/" target="_blank" rel="noopener noreferrer">诺贝尔奖网站，李政道生平</a>、<a href="https://news.sjtu.edu.cn/jdyw/20180405/8479.html" target="_blank" rel="noopener noreferrer">李政道在上海交大的演讲《以天之语，解物之道》</a>。</p>
 </section>
 <h3>两人的共同工作</h3>
@@ -3561,7 +3578,7 @@ Section 6. The Theory of Gravitation
 <p>1957 年，李政道与 Reinhard Oehme、杨振宁研究了<a href="https://doi.org/10.1103/PhysRev.106.340" target="_blank" rel="noopener noreferrer">电荷共轭、宇称和时间反演之间的关系</a>，并讨论中性 \(K\) 介子体系。后来，李政道又推动用高能重离子碰撞研究极端条件下的物质。大批粒子碰撞时，问题再次回到统计物理，能否用温度、集体流动和相变来描述它们？<a href="https://www.bnl.gov/newsroom/news.php?a=222034" target="_blank" rel="noopener noreferrer">布鲁克黑文国家实验室的回顾</a>记录了这段经历。</p>
 </li>
 </ul>
-<h3>科研与生活中的故事</h3>
+<h3>两人一起做研究的故事</h3>
 <h4>本想算磁化率，怎么找起了多项式的根？</h4>
 <p>杨振宁在访谈里说，算自发磁化时，一个矩阵元就让他忙了半年。李政道来了，二人想接着算磁化率。做了三四个星期，他们发现，这次要把一大批这样的矩阵元加起来。照原来的路走，得算到什么时候？</p>
 <p>既然大格子算不动，何不试试小的？杨振宁 2009 年在复旦座谈时回忆，1951 年和李政道研究这个问题，他们先算两三个自旋，再加到四五个。一个个多项式看起来各不相同，根却一次又一次落在同一个圆上。</p>
@@ -3588,19 +3605,36 @@ Section 6. The Theory of Gravitation
 <blockquote><p lang="en">“How do the molecules know?”</p><p>“分子怎么知道呢？”</p></blockquote>
 <p>这是黄克孙在访谈中转述的问法。杨振宁当场说，已经记不清爱因斯坦具体问了什么。他倒记得，早在 1938 年的阿姆斯特丹会议上，类似的问题就出现过。一个分子只和附近的分子相互作用，怎么会有一整瓶气体发生凝结的现象？</p>
 <p class="sm-story-source"><strong>两份回忆</strong>　<a href="https://news.sjtu.edu.cn/jdyw/20180405/8479.html" target="_blank" rel="noopener noreferrer">李政道在上海交大的演讲《以天之语，解物之道》</a>、<a href="https://chaosbk.physics.gatech.edu/library/CNYang2000.pdf#page=8" target="_blank" rel="noopener noreferrer">黄克孙访杨振宁，第 8–9 页（2000）</a>。</p>
+<h3>杨振宁的故事</h3>
 <h4>一趟面包车，解开一道搁下的题</h4>
 <p>1949 年 11 月初，在普林斯顿往返研究所的面包车上，Joaquin Luttinger 偶然对杨振宁说，Kaufman 用一组彼此反对易的矩阵简化了二维 Ising 问题。杨振宁恰好熟悉这套数学，一到研究所就把基本步骤推了出来。</p>
 <p>做出自发磁化的最后一步还得等一阵。1951 年夏天，杨振宁和夫人在伊利诺伊州厄巴纳迎来第一个孩子。他回忆，这篇论文就是在儿子出生后的第一个月里写成的。</p>
 <p class="sm-story-source"><strong>本人回忆</strong>　<a href="https://xsg.tsinghua.edu.cn/info/1004/1823.htm" target="_blank" rel="noopener noreferrer">清华校史馆，《杨振宁九十自述》</a>、<a href="https://chaosbk.physics.gatech.edu/library/CNYang2000.pdf#page=4" target="_blank" rel="noopener noreferrer">黄克孙访杨振宁，第 4–5 页（2000）</a>、<a href="https://doi.org/10.1103/PhysRev.76.1232" target="_blank" rel="noopener noreferrer">Bruria Kaufman，二维 Ising 模型的旋量解法（1949）</a>。</p>
-<h4>Fermi 追问李政道，太阳中心到底有多热？</h4>
-<p>李政道最喜欢的是粒子物理。做研究生时，Fermi 有一天偏偏问他太阳中心的温度。他答，大约一千万度。Fermi 紧接着问，这个数，你自己算过没有？</p>
-<p>李政道说计算太复杂，自己没算过。Fermi 便花了半天和他一起讨论。李政道后来在上海交大回忆，在那个还要靠计算尺的年代，老师要他养成的习惯是先亲自做一遍估计，再接受别人给出的数字。</p>
-<p class="sm-story-source"><strong>本人回忆</strong>　<a href="https://news.sjtu.edu.cn/jdyw/20180405/8479.html" target="_blank" rel="noopener noreferrer">李政道在上海交大的演讲《以天之语，解物之道》</a>。</p>
 <h4>杨振宁的实验室绰号</h4>
 <p>杨振宁初到芝加哥时，一心想写一篇实验博士论文。1946 年秋，他进了 Samuel Allison 的加速器实验组。同学碰上理论题会来请教他，轮到动手时，却编出一句押韵的话。杨振宁把它原样记在了自述里。</p>
 <blockquote><p lang="en">“Where there is Bang, there is Yang!”</p><p>“哪里有「砰」的一声，哪里就有杨！”</p></blockquote>
 <p>1948 年，Teller 来找他。既然手里已经有一篇理论论文，何不用它毕业？杨振宁起初很失望，想了两天才答应。他后来回忆，做完这个决定，自己如释重负。</p>
 <p class="sm-story-source"><strong>本人回忆</strong>　<a href="https://xsg.tsinghua.edu.cn/info/1004/1823.htm" target="_blank" rel="noopener noreferrer">清华校史馆，《杨振宁九十自述》</a>。</p>
+<h4>泡利打断报告，追问这个场有多重</h4>
+<p>1954 年，杨振宁到普林斯顿报告他和 Robert Mills 的工作。刚写下新引入的规范场，泡利就从台下追问，这个场的质量是多少？</p>
+<p>杨振宁后来回忆自己的回答是 <q lang="en">we did not know</q>，也就是「我们还不知道」。这个问题直指理论当时的难处。直接加上常见的质量项会破坏局域规范不变性，而他们原本想描述的是作用范围很短的核力。论文发表时，两位作者仍把质量列为一个待解决的问题。</p>
+<p>上课可以先停在泡利这一问。为保住一种对称性，你愿不愿意先发表一个还解释不了质量的理论？</p>
+<p class="sm-story-source"><strong>出处</strong>　<a href="https://arxiv.org/pdf/gr-qc/0012054#page=3" target="_blank" rel="noopener noreferrer">Straumann 引杨振宁回忆，第 3 页</a>、<a href="https://doi.org/10.1103/PhysRev.96.191" target="_blank" rel="noopener noreferrer">Yang 与 Mills，1954 年原论文</a>。</p>
+<h4>午饭桌上那句话，过了二十多年才听懂</h4>
+<p>1948 年，费米带一位法国人来芝加哥校园食堂吃饭。杨振宁和同学坐在旁边，听两人讨论了半天。散席后才知道，来客是数学家 André Weil。他在猜，物理学家给新粒子贴上的量子数，会不会和数学家用来区分几何结构的量有关。杨振宁回忆，当时几个学生都没听懂。</p>
+<p>到了 1970 年代，James Simons 跟杨振宁讲起纤维丛和陈类，他才重新想起那顿午饭。谈起陈省身与 Weil 后来分赴美国东西两岸，杨振宁还记下一句玩笑。按陈省身转述，Weil 说，陈往西走是想离中国近些，自己往东走是想离法国近些。</p>
+<p class="sm-story-source"><strong>出处</strong>　<a href="https://physicstoday.aip.org/features/quantum-numbers-chern-classes-and-a-bodhisattva" target="_blank" rel="noopener noreferrer">杨振宁，《量子数、陈类和菩萨》，Physics Today（2012）</a>。</p>
+<h4>书读不下去，就请赛蒙斯来讲</h4>
+<p>杨振宁和 James Simons 早就是石溪大学的同事。杨振宁在讲广义相对论时，注意到曲率的公式和杨–米尔斯场强的公式很像。他去找当时的数学系主任 Simons。对方一看就说，这两件事可以用纤维丛上的联络来理解，随手推荐了普林斯顿数学家 Norman Steenrod 的《纤维丛的拓扑学》。</p>
+<p>杨振宁把书带回去啃了几个小时，还是摸不着门道。他后来在演讲里打趣，现代数学书分两种，一种读不过第一页，另一种读不过第一句。在石溪的访谈里，他把 Steenrod 这本归到第二种。坐在旁边的 Simons 也承认，这本书他自己也没读到很后面。</p>
+<p>到了 1975 年初，杨振宁请 Simons 在午餐时间开一系列小讲座，给理论物理学的同事和学生讲微分形式和纤维丛。听完再回头看狄拉克的磁单极，物理中的磁荷量子化便有了几何解释。这些讨论也帮助杨振宁和吴大峻建立了把规范场术语和几何术语一一对应的「吴–杨字典」。</p>
+<p class="sm-story-source"><strong>本人回忆</strong>　<a href="https://www.ncmis.cas.cn/xwdt/zhxw/202510/t20251022_7994702.html" target="_blank" rel="noopener noreferrer">杨振宁与张奠宙对谈《杨振宁和当代数学》</a>、<a href="https://www.youtube.com/watch?v=zVWlapujbfo&t=252s" target="_blank" rel="noopener noreferrer">石溪大学，杨振宁与 James Simons 对谈</a>、<a href="https://doi.org/10.1103/PhysRevD.12.3845" target="_blank" rel="noopener noreferrer">吴大峻、杨振宁，1975 年论文</a>。</p>
+<h3>李政道的故事</h3>
+<h4>费米和李政道，为什么要做一把六英尺长的尺？</h4>
+<p>费米问李政道，太阳中心有多热？他答，大约一千万度。费米接着问，这个数字你自己算过没有？李政道承认，自己还没算过。</p>
+<p>这道题要反复计算温度的幂。那时还没有今天这样的计算工具，师生俩干脆自己做了一把约六英尺长的计算尺。李政道口述道，<q>他做了木匠活，我刻制并且摄影放大了log尺度的标尺。</q></p>
+<p>尺做好以后，他们才亲手把温度算出来。先让学生猜一猜，为什么把标尺画成对数刻度，就能把反复做乘法和乘方变成移动尺子？</p>
+<p class="sm-story-source"><strong>出处</strong>　<a href="https://www.thepaper.cn/newsDetail_forward_26401645" target="_blank" rel="noopener noreferrer">李政道口述《费米在芝加哥大学留下的记忆》</a>、<a href="https://news.sjtu.edu.cn/jdyw/20180405/8479.html" target="_blank" rel="noopener noreferrer">李政道在上海交大的演讲《以天之语，解物之道》</a>。</p>
 <h4>李政道的八十三分</h4>
 <p>在西南联大，叶企孙发现李政道已在读更深的电磁学书，就允许他不来听理论课，期末来考试就好。但有一条不能省，实验得亲手做。</p>
 <p>先看三张答卷左上角的分数。第一题 20，第二题 20，第三题 18。理论卷满分 60，他只丢了两分。那总评怎么会是 83 分？</p>
@@ -3612,8 +3646,18 @@ Section 6. The Theory of Gravitation
 <p>1995 年，一场科学与艺术研讨会把「镜像对称与微小不对称」交给画家。吴冠中的回答是一幅<a href="https://tdllib.sjtu.edu.cn/fw/ysg/kyhl/2.htm" target="_blank" rel="noopener noreferrer">《对称乎，未必，且看柳与影》</a>。树枝伸到水边，倒影里到底还能找到多少完全相同的细节？</p>
 <p>次年，吴冠中又为讨论复杂与简单的学术会议画了《流光》。李政道和吴冠中后来共同倡议举办科学与艺术展览。画可以引人提出问题，检验弱相互作用中的宇称还要靠可重复的计数实验。</p>
 <p class="sm-story-source"><strong>馆藏与展览</strong>　<a href="https://tdllib.sjtu.edu.cn/fw/ysg/kyhl/2.htm" target="_blank" rel="noopener noreferrer">李政道图书馆，科艺画廊第 16 件</a>、<a href="https://tdllib.sjtu.edu.cn/en/Services/Art_Gallery/Science_and_Art_Gallery/1.htm" target="_blank" rel="noopener noreferrer">李政道图书馆，科学与艺术馆藏</a>、<a href="https://www.enad.tsinghua.edu.cn/info/1061/2086.htm" target="_blank" rel="noopener noreferrer">清华美院，李政道与吴冠中倡议的科学与艺术展览</a>。</p>
-<h3>从多项式的根，到多项式的每一项</h3>
-<p>同一个配分函数，刚才我们把它分解成一次因子找零点。最后半节课换一个方向，把 Potts 模型的配分函数展开，看看每一项能画成怎样的图。</p>
+<h4>吴冠中给「曲」字加了一横，李政道又上台了</h4>
+<p>吴冠中嫌写出来的「曲」字不够有曲味，索性在中间添了一横。把字挂在家里，来访的人照样念「曲」。</p>
+<p>李政道听完，临时返回讲台。他想到，某些新发现起初也像一道做错的题，因为结果和大家原先相信的不同。交大的一次讲座上，他还引用杜甫的两句诗，说它们道出了自己的心声。</p>
+<blockquote><p>细推物理须行乐，何用浮名绊此身。</p></blockquote>
+<p class="sm-story-source"><strong>出处</strong>　<a href="https://www.tsinghua.edu.cn/info/1929/75926.htm" target="_blank" rel="noopener noreferrer">清华大学，李政道与吴冠中演讲纪实</a>、<a href="https://news.sjtu.edu.cn/jdyw/20180405/8479.html" target="_blank" rel="noopener noreferrer">李政道在上海交大的演讲《以天之语，解物之道》</a>。</p>
+<h4>一份申请，背后要寄多少封信？</h4>
+<p>李政道发起中美联合招考物理研究生项目 CUSPEA 时，招完考还得把每位学生的笔试成绩、履历和面试评价整理成册，寄给参加项目的美国大学。</p>
+<p>他在回忆里提到，从联系两边的学校到处理留学生遇到的具体困难，自己、夫人秦惠䇹和助理 Irene 一件件做。这也是为什么，看他的履历只看到一行「发起 CUSPEA」，翻开回忆却全是要办完的小事。</p>
+<p class="sm-story-source"><strong>出处</strong>　<a href="https://news.pku.edu.cn/info/2341/30381.htm" target="_blank" rel="noopener noreferrer">李政道《我和 CUSPEA》</a>。</p>
+<h3>延伸阅读</h3>
+<h4>从多项式的根，到多项式的每一项</h4>
+<p>还可以换一种方式读配分函数。把 Potts 模型的配分函数逐项展开，看看各项对应哪些连通簇与闭环。</p>
 <p>每条边有保留或删去两种选择。给连通簇描出边界，就得到闭环。试试两个点、两条平行边。一条都不留、只留一条、两条全留时，边界环数依次是二、一、二。只留一条有两种选法，合起来正是 Hopf 链环两个交叉的四种平滑方式。选择相应权重，再按交叉符号归一化，便能从括号多项式走到 Jones 多项式。</p>
 <p>据《Nature》的纪念文章，Vaughan Jones 在 1994 年罗马的一次报告上，用雪茄吹出烟圈开场。换到黑板上，画两个环就能问学生，哪里记录着它们到底有没有套在一起？</p>
 <p class="sm-story-source"><strong>延伸阅读</strong>　<a href="https://www.nature.com/articles/d41586-020-02752-0" target="_blank" rel="noopener noreferrer">Nature，Vaughan Jones 生平</a>、<a href="https://doi.org/10.1016/0040-9383(87)90009-7" target="_blank" rel="noopener noreferrer">Kauffman，State Models and the Jones Polynomial（1987）</a>。</p>
@@ -6595,13 +6639,13 @@ Section 6. The Theory of Gravitation
     "layout": "biography",
     "kind": "biography",
     "lines": [
-      "1922 年生于合肥。在昆明，吴大猷带他研究光谱与对称性，王竹溪教他统计力学。",
-      "1948 年在芝加哥大学随 Teller 获博士学位，次年到普林斯顿高等研究院。",
-      "1952 年发表二维 Ising 模型自发磁化的推导，和李政道一起发表相变理论。",
-      "1957 年与李政道共享诺贝尔物理学奖。后来在石溪和清华参与建设理论物理研究机构。"
+      "生于合肥，在西南联大学习。1948 年在芝加哥大学获博士学位，后来在普林斯顿、石溪和清华工作。",
+      "统计力学上，他精确算出二维 Ising 模型的自发磁化，又与李政道用配分函数的零点解释相变。",
+      "他与 Mills 提出非阿贝尔规范场理论，后来成为描述强相互作用和电弱相互作用的基础。",
+      "他与李政道提出检验弱相互作用是否遵守镜像对称的办法。实验发现宇称不守恒，两人于 1957 年获诺贝尔物理学奖。"
     ],
     "incremental": false,
-    "lead": "在西南联大，两位老师把他引向了两条研究之路。",
+    "lead": "在西南联大，吴大猷教他从光谱里找对称性，王竹溪带他走进统计力学。",
     "images": [
       {
         "src": "teaching/2026F_SM/portraits/yang-chen-ning.jpg",
@@ -6634,13 +6678,12 @@ Section 6. The Theory of Gravitation
     "layout": "biography",
     "kind": "biography",
     "lines": [
-      "老师紧接着问，这个数你自己算过吗？李政道没算过。于是师生俩花了半天一起讨论。",
-      "1926 年生于上海。战时在浙江大学和西南联大学习，1946 年赴芝加哥。",
-      "1950 年在 Fermi 指导下获博士学位，研究白矮星的能量来源。次年到普林斯顿高等研究院。",
-      "1953 年起任教于哥伦比亚大学。后来推动中美联合招考物理研究生项目。"
+      "生于上海，曾在浙江大学和西南联大学习。1950 年随费米获得博士学位，1953 年起在哥伦比亚大学任教。",
+      "他与杨振宁把配分函数延伸到复平面，发现零点逼近实磁场的方式能揭示相变。",
+      "两人发现弱相互作用中的宇称守恒尚缺直接检验，并提出实验方案。吴健雄等验证了宇称不守恒，两人于 1957 年获诺贝尔物理学奖。",
+      "他提出可精确求解的 Lee 模型，用来研究理论里的质量和耦合常数如何对应到实验测量。"
     ],
     "incremental": false,
-    "lead": "Fermi 问，太阳中心有多热？李政道答，约一千万度。",
     "images": [
       {
         "src": "teaching/2026F_SM/portraits/tsung-dao-lee.jpg",
@@ -6745,7 +6788,7 @@ Section 6. The Theory of Gravitation
     "incremental": false,
     "lines": [
       "1949 年，Luttinger 在通勤车上告诉杨振宁，Kaufman 用一组反对易矩阵简化了二维 Ising 问题。这套数学杨振宁恰好很熟。",
-      "一个矩阵元算了半年。最后，分子和分母里的一大堆椭圆函数居然全部消去。",
+      "杨振宁说，这是他研究生涯中「最漫长的一次计算」。断断续续算了约半年，分子和分母里的椭圆函数最后竟全消去了。",
       "1951 年夏天，儿子出生后一个月内写完论文，次年发表。这里的 \\(1/8\\) 正是磁化临界指数。"
     ],
     "lead": "Onsager 公布了自发磁化的答案，却一直没发表推导。",
@@ -6770,11 +6813,15 @@ Section 6. The Theory of Gravitation
       {
         "label": "杨振宁，二维 Ising 模型的自发磁化（1952）",
         "url": "https://doi.org/10.1103/PhysRev.85.808"
+      },
+      {
+        "label": "杨振宁论文集自述，第 12 页（普林斯顿高等研究院引述）",
+        "url": "https://www.ias.edu/ideas/chen-ning-yang-retrospective"
       }
     ]
   },
   {
-    "title": "4. 他们各自还问过什么问题？",
+    "title": "4. 两人各自走了哪些路？",
     "layout": "yl-fields",
     "kind": "contributions",
     "incremental": false,
@@ -6783,7 +6830,8 @@ Section 6. The Theory of Gravitation
       {
         "heading": "杨振宁与 Mills，怎样比较不同地点的内部方向？",
         "lines": [
-          "如果每一点都可以独立选择内部基底，就得规定如何把场从一点搬到另一点。沿两个方向走，先后顺序会影响结果。场强里多出的矩阵对易子，就记录了这种差别。"
+          "若每一点都能独立选择内部基底，就得规定怎样把场从一点搬到另一点。两步交换顺序，结果一般不同，场强里的对易子正记录了这个差别。",
+          "Yang–Mills 理论后来成为描述强相互作用和电弱相互作用的基础。"
         ],
         "wide": true,
         "formulas": [
@@ -6795,7 +6843,7 @@ Section 6. The Theory of Gravitation
       {
         "heading": "李政道，理论里的量怎样同实验比较？",
         "lines": [
-          "1954 年，他提出可精确求解的 Lee 模型，研究质量与耦合常数怎样重整化。1964 年，他和 Nauenberg 证明，对实验分辨不开的简并初态和末态作适当的平均与求和，单独计算时出现的奇异项可以抵消。"
+          "Lee 模型让质量和耦合的重整化可以精确计算。后来他与 Nauenberg 发现，把仪器分辨不开的过程按规则合并，单独计算时出现的奇异项可以抵消。"
         ],
         "wide": true
       }
@@ -6918,16 +6966,16 @@ Section 6. The Theory of Gravitation
     ]
   },
   {
-    "title": "爱因斯坦桌上的两篇论文",
+    "title": "1952 年，与爱因斯坦谈相变",
     "layout": "yl-office",
     "kind": "story",
     "incremental": false,
     "lines": [
-      "李政道记得，他们一进办公室，就见两篇论文摊在桌上。讲的是相变，距离提出宇称问题还有四年。",
-      "同一期《Physical Review》，第 404 页是 Yang 与 Lee，讲相变与零点。第 410 页是 Lee 与 Yang，证明圆定理。",
-      "他们谈了一个多小时。爱因斯坦慢慢地问，尽是最基本的物理问题。多年以后，李政道还记得告别时握的那只手，又大、又厚、又温暖。"
+      "两篇相变论文发表后，爱因斯坦托 Bruria Kaufman 邀请杨振宁和李政道去谈谈。",
+      "李政道说：“他的问题都着重于物理的基本概念。” 临别握手时，他记得“他的手大，厚而温暖”。",
+      "黄克孙后来问起爱因斯坦当时说了什么。杨振宁答：“我不太记得爱因斯坦当时在问什么。”（访谈原文为英文）"
     ],
-    "lead": "1952 年，Kaufman 捎来口信，爱因斯坦想和他们谈谈。",
+    "lead": "李政道在 2009 年的演讲中回忆这次见面。",
     "images": [
       {
         "src": "teaching/2026F_SM/figures/chandra-yang-lee-uchicago-apf1-03706.jpg",
@@ -6950,28 +6998,85 @@ Section 6. The Theory of Gravitation
       {
         "label": "Lee 与 Yang，相变理论 II，410–419 页（1952）",
         "url": "https://doi.org/10.1103/PhysRev.87.410"
+      },
+      {
+        "label": "黄克孙访杨振宁，访谈 PDF 第 8–9 页",
+        "url": "https://chaosbk.physics.gatech.edu/library/CNYang2000.pdf#page=8"
       }
     ]
   },
   {
-    "title": "两位理论物理学家的实验课",
+    "title": "杨振宁的实验室绰号，和泡利的追问",
+    "layout": "classroom-quote",
+    "kind": "story",
+    "incremental": false,
+    "lines": [],
+    "blocks": [
+      {
+        "heading": "在芝加哥，同学给他编了一句顺口溜",
+        "lines": [
+          "“Where there is a bang, there is Yang.” 哪里有「砰」的一声，哪里就有杨。同学们遇到理论题会来问他。杨振宁本来想做实验，后来听从 Teller 的建议，用理论工作写成博士论文。"
+        ],
+        "wide": true
+      },
+      {
+        "heading": "报告才开始，泡利就问这个场有多重",
+        "lines": [
+          "1954 年，杨振宁在普林斯顿讲他和 Mills 的研究。泡利追问规范场的质量。他回忆，自己只能答「我们还不知道」。"
+        ],
+        "wide": false
+      },
+      {
+        "heading": "书读不下去，就请赛蒙斯来讲",
+        "lines": [
+          "石溪同事 Simons 推荐了 Steenrod 的《纤维丛的拓扑学》。杨振宁打趣，数学书有两种，一种读不过第一页，一种读不过第一句。1975 年，他请 Simons 用午餐时间给大家讲纤维丛。"
+        ],
+        "wide": false
+      }
+    ],
+    "sources": [
+      {
+        "label": "杨振宁自述引文，普林斯顿高等研究院回顾",
+        "url": "https://www.ias.edu/ideas/chen-ning-yang-retrospective"
+      },
+      {
+        "label": "Straumann 引杨振宁回忆，第 3 页",
+        "url": "https://arxiv.org/pdf/gr-qc/0012054#page=3"
+      },
+      {
+        "label": "Yang 与 Mills，1954 年原论文",
+        "url": "https://doi.org/10.1103/PhysRev.96.191"
+      },
+      {
+        "label": "杨振宁，《量子数、陈类和菩萨》，Physics Today（2012）",
+        "url": "https://physicstoday.aip.org/features/quantum-numbers-chern-classes-and-a-bodhisattva"
+      },
+      {
+        "label": "杨振宁与张奠宙对谈《杨振宁和当代数学》",
+        "url": "https://www.ncmis.cas.cn/xwdt/zhxw/202510/t20251022_7994702.html"
+      },
+      {
+        "label": "石溪大学，杨振宁与 James Simons 对谈",
+        "url": "https://www.youtube.com/watch?v=zVWlapujbfo&t=252s"
+      }
+    ]
+  },
+  {
+    "title": "李政道的六英尺计算尺和 83 分考卷",
     "layout": "yl-exam",
     "kind": "story",
     "incremental": false,
     "lines": [],
     "blocks": [
       {
-        "heading": "芝加哥实验室里的顺口溜",
+        "heading": "太阳有多热，自己算过吗？",
         "lines": [
-          "“哪里有「砰」的一声，哪里就有杨！”",
-          "杨振宁原想做实验。同学有理论题就来请教他，轮到他动手，却编了这句玩笑。后来 Teller 劝他用理论论文毕业。"
+          "太阳中心约一千万度，费米偏要他亲手算。两人做了一把六英尺长的计算尺。费米做木工，李政道做对数标尺。"
         ],
-        "wide": true,
-        "lead": "“Where there is Bang, there is Yang!”",
-        "englishQuote": true
+        "wide": true
       },
       {
-        "heading": "答卷只丢了两分，李政道怎么只得了 83 分？",
+        "heading": "三道题只丢两分，总评怎么是 83？",
         "lines": [
           "三道题得了 20、20、18 分。实验另占 40 分，他只得了 25 分。他记得，自己弄断了电流计的悬丝。",
           "1993 年，叶企孙的家人找出这三张土纸。半个世纪前的答卷，老师一直留着。"
@@ -7005,6 +7110,14 @@ Section 6. The Theory of Gravitation
       {
         "label": "清华大学档案馆、校史馆，优良学风档案史料展（2019）",
         "url": "https://www.tsinghua.edu.cn/info/1660/32716.htm"
+      },
+      {
+        "label": "李政道口述《费米在芝加哥大学留下的记忆》",
+        "url": "https://www.thepaper.cn/newsDetail_forward_26401645"
+      },
+      {
+        "label": "李政道在上海交大的演讲《以天之语，解物之道》",
+        "url": "https://news.sjtu.edu.cn/jdyw/20180405/8479.html"
       }
     ]
   }
